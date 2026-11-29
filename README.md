@@ -19,13 +19,13 @@ This repository is where you can check those promises for yourself.
 | Folder | What it holds |
 |---|---|
 | [`examples/pp1-change3/`](examples/pp1-change3/) | A worked example of a sealed, timestamped rule, with its proof files and step-by-step instructions to verify it yourself. |
-| [`plans/`](plans/) | Sealed plans and rules for tests now waiting to run, each with its proofs, and proofs for the M1 pilot files that are held back until the pilot allows. |
+| [`plans/`](plans/) | Sealed plans and rules for tests now waiting to run (and, for C1, the code they pin), each with its proofs, and proofs for the M1 pilot files that are held back until the pilot allows. |
 | [`register/`](register/) | The public funding register: the project's funding sources, including the lead's own spending (without amounts), and every decision on an outside funding offer. Currently: no outside funders. |
 | [`results/phase1/`](results/phase1/) | The Phase 1 result reported in our first post: the evidence auditor against prediction markets and expert panels. |
 | [`CORRECTIONS.md`](CORRECTIONS.md) | The public corrections log. |
 | [`SHA256SUMS`](SHA256SUMS) | Fingerprints of every file in this repository. |
 
-More records will be added as they are screened for release: the code the plans name, the decision log and further results.
+More records will be added as they are screened for release: the rest of the code the plans name, the decision log and further results.
 
 ## What is not here, and why
 

@@ -1,0 +1,4 @@
+2c4a194f4b1032318ca5a31a32b0503cfa8f8f964d0688bdcc4184c9b479e203  build_store_v04.py
+ba9e280b44b35e668ba7e5574ccab9d19fab9b52dff895d4cfcc266bdafbf9cc  store.db (build output)
+ad6d6d47a1a466be6dc4c043368dc2a366875dc7376b81f083cad71aec5c8e38  logs.db (build output, before any log row is appended)
+1ab1c2bc312e3bba4f07ecf09e2e0062138c82bb4f9e223d6ee9c30800751dea  c1.db (build output, empty)

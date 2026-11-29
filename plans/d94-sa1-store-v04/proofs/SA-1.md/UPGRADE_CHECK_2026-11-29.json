@@ -1,0 +1,71 @@
+{
+ "file": "SA-1.md",
+ "digest": "1abe56e8cb799fec89d08059da93094688f3bad1b02babc7ddc2418c0c80d0be",
+ "calendars": {
+  "a.pool.opentimestamps.org": {
+   "attestations": [
+    {
+     "bitcoin_height": 977572,
+     "merkle_le": "0983a0cd4defc9332df7ef6802742fe04ded04e087032309824611d1e112afc5",
+     "via": "https://alice.btc.calendar.opentimestamps.org",
+     "explorers": {
+      "agree": true,
+      "hash": "00000000000000000000cfad8ad34ed48b478989b638ccea25d3a556a718c37e",
+      "merkle_root": "c5af12e1d111468209230387e004ed4de02f740268eff72d33c9ef4dcda08309",
+      "time": 1795641357
+     },
+     "merkle_ok": true
+    }
+   ]
+  },
+  "alice.btc.calendar.opentimestamps.org": {
+   "attestations": [
+    {
+     "bitcoin_height": 977572,
+     "merkle_le": "0983a0cd4defc9332df7ef6802742fe04ded04e087032309824611d1e112afc5",
+     "via": "https://alice.btc.calendar.opentimestamps.org",
+     "explorers": {
+      "agree": true,
+      "hash": "00000000000000000000cfad8ad34ed48b478989b638ccea25d3a556a718c37e",
+      "merkle_root": "c5af12e1d111468209230387e004ed4de02f740268eff72d33c9ef4dcda08309",
+      "time": 1795641357
+     },
+     "merkle_ok": true
+    }
+   ]
+  },
+  "b.pool.opentimestamps.org": {
+   "attestations": [
+    {
+     "bitcoin_height": 977573,
+     "merkle_le": "d8e0687070e71cea921ae6d56c360a648a3a1d96dd321bbfa7daa026b453c818",
+     "via": "https://bob.btc.calendar.opentimestamps.org",
+     "explorers": {
+      "agree": true,
+      "hash": "0000000000000000000091609cd261e1b49b39b0c6488ee860bbe2fb8f02e3a3",
+      "merkle_root": "18c853b426a0daa7bf1b32dd961d3a8a640a366cd5e61a92ea1ce7707068e0d8",
+      "time": 1795641673
+     },
+     "merkle_ok": true
+    }
+   ]
+  },
+  "bob.btc.calendar.opentimestamps.org": {
+   "attestations": [
+    {
+     "bitcoin_height": 977573,
+     "merkle_le": "d8e0687070e71cea921ae6d56c360a648a3a1d96dd321bbfa7daa026b453c818",
+     "via": "https://bob.btc.calendar.opentimestamps.org",
+     "explorers": {
+      "agree": true,
+      "hash": "0000000000000000000091609cd261e1b49b39b0c6488ee860bbe2fb8f02e3a3",
+      "merkle_root": "18c853b426a0daa7bf1b32dd961d3a8a640a366cd5e61a92ea1ce7707068e0d8",
+      "time": 1795641673
+     },
+     "merkle_ok": true
+    }
+   ]
+  }
+ },
+ "min_confirmed_height": 977572
+}

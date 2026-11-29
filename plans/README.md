@@ -1,6 +1,6 @@
 # Sealed plans
 
-Each folder holds one approved plan or rule, exactly as sealed. Each also has its proofs: four OpenTimestamps files (Bitcoin) and a FreeTSA signed timestamp. The step-by-step guide is in [`examples/pp1-change3/`](../examples/pp1-change3/README.md), which also holds the FreeTSA certificates. For example, from inside `plans/d83-dp2-prereg/`:
+Each folder holds one approved plan or rule, copied byte for byte from the sealed or recorded text. Most also have its proofs (exceptions are noted in the funding rules section): four OpenTimestamps files (Bitcoin) and a FreeTSA signed timestamp. The step-by-step guide is in [`examples/pp1-change3/`](../examples/pp1-change3/README.md), which also holds the FreeTSA certificates. For example, from inside `plans/d83-dp2-prereg/`:
 
 ```
 sha256sum dp2-prereg.md
@@ -9,7 +9,7 @@ ots info opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 ots verify -f dp2-prereg.md opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 ```
 
-**The D107 and D108 Bitcoin proofs are pending** (submitted 2026-11-29; `ots upgrade` completes them once the calendars confirm). **None of these tests has produced results yet,** and the three mathematics rules are not yet fully in use. The tests wait for API credits (expected around 30 November 2026). They are published now so that you can later check that results were scored by the rules written in advance.
+**Some Bitcoin proofs are shipped as the calendars' pending files:** D107, D108 and D106 (submitted 2026-11-29) and D91 (see its row). `ots upgrade <file>.ots` fetches the confirmation from the calendar and completes the proof. **None of these tests has produced results yet,** and the three mathematics rules are not yet fully in use. The tests wait for API credits (expected around 30 November 2026). They are published now so that you can later check that results were scored by the rules written in advance.
 
 **Known labels in these sealed texts.** Sealed files can't be edited, so here are the corrections to labels inside them. Each plan's FreeTSA time is the authority for when it was fixed.
 
@@ -20,6 +20,8 @@ ots verify -f dp2-prereg.md opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 | D82 | ratified "~13:25 PT" (twice) | ratified before 13:16:32 PT, the FreeTSA time |
 | D83 | status "v2, 2026-11-24 ~14:00 PT" | the drafting estimate; sealed at 13:47:12 PT |
 | D89 | title says "(draft v2)" | ratified as v2.1, as its own status line says |
+| D91 (C1 text) | title "(draft v2)"; status "Not sealed" | ratified as v2.1 (D91); sealed with its supporting rules on 2026-11-29 (D108) |
+| D91 (C1 text) | decision 5: seal before the AI for Science application | the application is deferred by the project lead until the system has been tested further (D108); nothing has been sent |
 
 | Decision | Folder | What it is, in plain words | FreeTSA time (UTC) | Bitcoin blocks |
 |---|---|---|---|---|
@@ -30,7 +32,7 @@ ots verify -f dp2-prereg.md opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 | D83 | [`d83-dp2-prereg/`](d83-dp2-prereg/) | **Discovery pilot 2.** An AI "Scientist" predicts whether 12 registered studies, accepted before their data exist, will support their main hypothesis. These are studies accepted in principle before their results are known. Its predictions are compared with two sceptical AI forecasters, a coin flip and the historical base rate (44%). Scored by Brier score only; nothing it predicts changes any status in the system. | 2026-11-24 21:47:12 | 977425, 977426 |
 | D88 | [`d88-dp2-addendum-r1/`](d88-dp2-addendum-r1/) | **The program that runs discovery pilot 2's AI roles.** Its safeguards include: the sceptics see exactly the committed study texts; a dry run comes first; every call is logged; and a flag from the check for already-known outcomes is a failure unless the project lead clears it with a logged reason. | 2026-11-24 22:49:06 | 977427, 977431 |
 | D89 | [`d89-ma1-ma7/`](d89-ma1-ma7/) | **Checking formal proofs and searching the literature.** When does a machine-checked proof really prove the original claim (two reviews, both must pass, at least one by an audited setup, plus a named expert's sign-off)? And which sources must be searched before a result is called new? The literature-search rules (MA7) are adopted. *The proof check (MA1) is not yet in force:* it must first pass a test with deliberately planted faults, and the rulebook's code must be amended (v1.7). | 2026-11-24 22:58:51 | 977428, 977431 |
-| D107 | [`d107-funding-register-c2/`](d107-funding-register-c2/) | **Funding rules in practice.** The public funding register (who pays for the project, and on what terms; currently no outside funders) and the checklist every funding offer must pass before it is accepted or applied for. Both are designed so that money can fund the engine but never a result. The live register is [`register/REGISTER.md`](../register/REGISTER.md). *These texts cite project rules not yet published here (D59, D106, the funder-parity check C1, and its store, gate and code amendments SA-1, GA-1, CS-1); they will be released after screening, and their fingerprints are below.* | 2026-11-29 22:30:50, 22:30:55 | pending |
+| D107 | [`d107-funding-register-c2/`](d107-funding-register-c2/) | **Funding rules in practice.** The public funding register (who pays for the project, and on what terms; currently no outside funders) and the checklist every funding offer must pass before it is accepted or applied for. Both are designed so that money can fund the engine but never a result. The live register is [`register/REGISTER.md`](../register/REGISTER.md). *D59, D106 and the C1 text are published in the funding rules section below. C1's store, gate and code amendments (SA-1, GA-1, CS-1) are not yet published; their fingerprints are listed below.* | 2026-11-29 22:30:50, 22:30:55 | pending |
 
 ## Held back for now: the M1 mathematics pilot
 
@@ -76,4 +78,16 @@ C1 compares how claims linked to an interested funder are treated with matched c
 | CS-1 pin list `C1CODE.sha256` | D96 | `2f947b45efdf3652dc587c663517634825b706b719f64f7297c59c7b7b6d404d` |
 | Register v2.1 and C2 v2.1 (seals) | D107 | `bf5242d098545daed21c654a17284bf214234707e3c6cc80776ac7c6904a1115`, `e05a77abf82bbf02c196d058f4509022412f7301a70594fcfcc7a12b77920337` |
 
-The texts behind these fingerprints are released after screening; when they are, you can check them against this table.
+D59, the C1 text and D106 are now published (next section). The SA-1, GA-1 and CS-1 texts and code are released after their own screening; you can then check them against this table.
+
+## Funding rules (published 2026-11-29)
+
+In these texts, "the user" is the project lead. They cite some project documents that are not yet public: D57 (the input gate), D58 (decision layers), principle P8, the C1 store specification (`c1-store-spec.md`, put into effect as SA-1 and GA-1; it holds C1's status order, matching fields and refuse patterns), the audit reports named in C1 §11 and in D106, and internal file paths. They will be released after screening; fingerprints for SA-1, GA-1 and CS-1 are in the table above.
+
+| Decision | Folder | What it is, in plain words | When it was fixed | Proof |
+|---|---|---|---|---|
+| D59 | [`d59-funding-independence/`](d59-funding-independence/) | **Funding independence.** "Money can fund the engine, never a result": eight rules (F1–F8) and two checks (C1, C2), with the project lead's answers on restricted grants, concentration, interested funders and AI model providers. | The project's own record says 2026-11-21. **There is no outside timestamp:** D59 predates the project's timestamping (from 2026-11-23). Its seal line proves only that the text is unchanged since that line was written. The earliest outside evidence of this exact text is the C1 seal record (held back; FreeTSA 2026-11-29 22:36:51 UTC), which lists this fingerprint, and this release. | Seal line `a71dbc34b123521e8263e1bd4860d3cc16cde02a171494b6534128d8c6363e54` |
+| D91 | [`d91-c1-funder-parity/`](d91-c1-funder-parity/) | **The funder-parity check (C1), as ratified on 2026-11-25.** How claims linked to an interested funder are compared with matched claims that have no link, what triggers a review, and what is published. Sealed with its supporting rules on 2026-11-29 (D108). | FreeTSA 2026-11-25 12:12:41 UTC | Bitcoin blocks **977516** (a.pool, alice) and **977519** (b.pool, bob). The `.ots` files are the calendars' pending files; `ots upgrade` completes them. Our check of the upgrades, with each block's merkle root compared against two block explorers, is in `opentimestamps/UPGRADE_CHECK_2026-11-29.json`. Ratified-text hash `83b38721158bda7942f893ef35bbdc7f6e682166b2fd8b86f658e0d2e1be6446` |
+| D106 | [`d106-funding-classification/`](d106-funding-classification/) | **Funding classification and definitions: the record of the project lead's four answers.** The API credits included in the lead's paid Claude Max plan count as self-funding, not as provider credits; the 50% caps are measured on outside money over the calendar year; no money from individuals until a rule allows it; the lead's own spending is listed without amounts. | Decided about 14:23 PT on 2026-11-29. **This record was timestamped about 52 minutes later** (FreeTSA 23:15:14 UTC), and about 40 minutes after the D107 and D108 texts that apply it (which name D106 but do not fingerprint it). | Bitcoin proofs pending |
+
+**Recomputing the inner hashes.** The C1 text: take everything above the "RATIFIED-TEXT HASH" line, strip trailing newlines, add one newline, and hash it (`python3 -c "import hashlib;t=open('c1-funder-parity.md').read().split('\n**RATIFIED-TEXT HASH')[0];print(hashlib.sha256((t.rstrip('\n')+'\n').encode()).hexdigest())"`). D59: take everything above the `---` line that precedes the SEAL line, with no trailing newline (`python3 -c "import hashlib;t=open('d59_proposal.md').read().split('\n---\n**SEAL')[0];print(hashlib.sha256(t.encode()).hexdigest())"`).

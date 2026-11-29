@@ -9,7 +9,7 @@ ots info opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 ots verify -f dp2-prereg.md opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 ```
 
-**None of these tests has produced results yet,** and the three mathematics rules are not yet fully in use. The tests wait for API credits (expected around 30 November 2026). They are published now so that you can later check that results were scored by the rules written in advance.
+**The D107 and D108 Bitcoin proofs are pending** (submitted 2026-11-29; `ots upgrade` completes them once the calendars confirm). **None of these tests has produced results yet,** and the three mathematics rules are not yet fully in use. The tests wait for API credits (expected around 30 November 2026). They are published now so that you can later check that results were scored by the rules written in advance.
 
 **Known labels in these sealed texts.** Sealed files can't be edited, so here are the corrections to labels inside them. Each plan's FreeTSA time is the authority for when it was fixed.
 
@@ -30,6 +30,7 @@ ots verify -f dp2-prereg.md opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 | D83 | [`d83-dp2-prereg/`](d83-dp2-prereg/) | **Discovery pilot 2.** An AI "Scientist" predicts whether 12 registered studies, accepted before their data exist, will support their main hypothesis. These are studies accepted in principle before their results are known. Its predictions are compared with two sceptical AI forecasters, a coin flip and the historical base rate (44%). Scored by Brier score only; nothing it predicts changes any status in the system. | 2026-11-24 21:47:12 | 977425, 977426 |
 | D88 | [`d88-dp2-addendum-r1/`](d88-dp2-addendum-r1/) | **The program that runs discovery pilot 2's AI roles.** Its safeguards include: the sceptics see exactly the committed study texts; a dry run comes first; every call is logged; and a flag from the check for already-known outcomes is a failure unless the project lead clears it with a logged reason. | 2026-11-24 22:49:06 | 977427, 977431 |
 | D89 | [`d89-ma1-ma7/`](d89-ma1-ma7/) | **Checking formal proofs and searching the literature.** When does a machine-checked proof really prove the original claim (two reviews, both must pass, at least one by an audited setup, plus a named expert's sign-off)? And which sources must be searched before a result is called new? The literature-search rules (MA7) are adopted. *The proof check (MA1) is not yet in force:* it must first pass a test with deliberately planted faults, and the rulebook's code must be amended (v1.7). | 2026-11-24 22:58:51 | 977428, 977431 |
+| D107 | [`d107-funding-register-c2/`](d107-funding-register-c2/) | **Funding rules in practice.** The public funding register (who pays for the project, and on what terms; currently no outside funders) and the checklist every funding offer must pass before it is accepted or applied for. Both are designed so that money can fund the engine but never a result. The live register is [`register/REGISTER.md`](../register/REGISTER.md). *These texts cite project rules not yet published here (D59, D106, the funder-parity check C1, and its store, gate and code amendments SA-1, GA-1, CS-1); they will be released after screening, and their fingerprints are below.* | 2026-11-29 22:30:50, 22:30:55 | pending |
 
 ## Held back for now: the M1 mathematics pilot
 
@@ -57,3 +58,22 @@ What you **can** check now: [`held-back/m1-pilot/`](held-back/m1-pilot/) holds t
 | — | `chain-head-5b372cb43708d6ba` | (chain head, after D90) | `5b372cb43708d6ba3797c56e78754c8fa0d204fdd824a617b01f9b5e77ce46d2` | 2026-11-25 11:51:08 | 977516, 977519 |
 
 Each held-back folder holds the four `.ots` proofs, the FreeTSA reply (`.tsr`) and the request (`.tsq`). Without the file you can still read the FreeTSA reply with `openssl ts -reply -in <file>.tsr -text`, which shows the fingerprint and time, and inspect each `.ots` proof with `ots info`. To check that a proof belongs to the file, you need the file itself, once it's released.
+
+## The funder-parity check (C1): sealed 2026-11-29 (D108)
+
+C1 compares how claims linked to an interested funder are treated with matched claims that have no funder link. It was sealed on 2026-11-29, together with the rules and programs it runs on. **The seal record is held back for now:** it mentions details of the running M1 pilot, so it is released once the pilot's rules allow. Its proofs are in [`held-back/c1-seal/`](held-back/c1-seal/) (FreeTSA 2026-11-29 22:36:51 UTC; Bitcoin proofs pending).
+
+| Item | Decision | Fingerprint (sha256) |
+|---|---|---|
+| C1 seal record (`C1-SEAL.md`, held back) | D108 | `822a0d1ced9bdba6dfd6de6e888539978fa3de455f72eca4767e81fbf5221542` (whole file; its seal line is `361c63c7e1ed2e6864c66b248fa32b924ca89a3e386e93dd3a61064038a826ac`) |
+| D59 funding independence (seal) | D59 | `a71dbc34b123521e8263e1bd4860d3cc16cde02a171494b6534128d8c6363e54` |
+| C1 text v2.1 (ratified-text hash) | D91 | `83b38721158bda7942f893ef35bbdc7f6e682166b2fd8b86f658e0d2e1be6446` |
+| Store amendment SA-1 (seal) | D94 | `c4aa30390eb688ba553638489a3b1be6fbdbfe3e0eca7f96d79d3e0f1034d396` |
+| SA-1 pin list `SA1.sha256` | D94 | `2d1ce17be638fef3486463d7009de1f5db466b0262280d5ffb413c8346722a65` |
+| Gate amendment GA-1 (seal) | D95 | `92b078defcf9e27d9085826899b0631dc3206bc5da4237d07a7b13a913cdb157` |
+| GA-1 pin list `GA1.sha256` | D95 | `9983a57fd6e8741b8cff651502cb044e1958253028e9bdf20fb0fc91a68c8ccc` |
+| C1 scripts CS-1 (seal) | D96 | `fa09fe653b664e79d980612395e0a90eda65918459304d170879afa8db84e9db` |
+| CS-1 pin list `C1CODE.sha256` | D96 | `2f947b45efdf3652dc587c663517634825b706b719f64f7297c59c7b7b6d404d` |
+| Register v2.1 and C2 v2.1 (seals) | D107 | `bf5242d098545daed21c654a17284bf214234707e3c6cc80776ac7c6904a1115`, `e05a77abf82bbf02c196d058f4509022412f7301a70594fcfcc7a12b77920337` |
+
+The texts behind these fingerprints are released after screening; when they are, you can check them against this table.

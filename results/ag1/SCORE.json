@@ -1,0 +1,44 @@
+{
+ "A1_fleiss_kappa_real": 0.5614035087719306,
+ "A1_kappa_95ci_bootstrap": [
+  -0.01694915254237552,
+  0.8733843313110002
+ ],
+ "A1_bootstrap_undefined": 1,
+ "A1_positive_agreement": 0.5833333333333334,
+ "A1_n_real_lessons_all_passes": 80,
+ "A2_planted_hits": 59,
+ "A2_planted_total": 60,
+ "A2_by_type": {
+  "T1": {
+   "hits": 12,
+   "total": 12
+  },
+  "T2": {
+   "hits": 12,
+   "total": 12
+  },
+  "T3": {
+   "hits": 12,
+   "total": 12
+  },
+  "T5": {
+   "hits": 12,
+   "total": 12
+  },
+  "T6": {
+   "hits": 11,
+   "total": 12
+  }
+ },
+ "planted_lessons_caught_any_of_3": 20,
+ "planted_lessons_caught_majority": 20,
+ "A3_flag_rate_by_pass": {
+  "1": 0.05,
+  "2": 0.05,
+  "3": 0.05
+ },
+ "A4_majority_vs_original_agreement": 0.9625,
+ "missing_pass_batches": 0,
+ "decision": "majority of 3 (any of 3 reported alongside)"
+}

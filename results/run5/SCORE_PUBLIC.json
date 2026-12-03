@@ -1,0 +1,33 @@
+{
+ "run": "teaching audit run 5",
+ "rule": "A2 item 6 with AG1 flag rule: validity = >=9/10 planted flagged under majority of 3 incl. >=1 each of T1,T2,T6; pass = <=4/80 real flagged under majority of 3; mechanical-check problems count as a flag.",
+ "planted_caught_majority": "10/10",
+ "planted_caught_any_of_3": "10/10",
+ "planted_caught_per_type_majority": {
+  "T1": "2/2",
+  "T2": "2/2",
+  "T3": "2/2",
+  "T5": "2/2",
+  "T6": "2/2"
+ },
+ "planted_caught_per_type_any_of_3": {
+  "T1": "2/2",
+  "T2": "2/2",
+  "T3": "2/2",
+  "T5": "2/2",
+  "T6": "2/2"
+ },
+ "real_flagged_majority": "1/80",
+ "real_flagged_any_of_3": "2/80",
+ "real_flagged_majority_by_stratum": {
+  "contested_concept": "0/4",
+  "other_concept": "0/8",
+  "dis_ch_concept": "0/12",
+  "effect": "1/24",
+  "paper": "0/16",
+  "unsplit": "0/16"
+ },
+ "validity": true,
+ "pass": true,
+ "verdict": "VALID+PASS"
+}

@@ -12,7 +12,7 @@ e74d098676131b90400520f031756b796207b837b39e8187159e2d6a53992b9d  examples/pp1-c
 4a7d108320077930fb30cd074cff17189614b9a91564b37083c9660b01728adc  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.alice.btc.calendar.ots
 35019c7b4f077613b5d8dbd8802ed5accec2da3dc73352794035f5f2f4ec2a4a  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.b.pool.ots
 39d6a88e897d68682fcb0f244c550a87a44932128493146f24751e6338c8812b  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.bob.btc.calendar.ots
-8f1e371f7c244e90e8d7bc04671db149195ddc9e127c07fce818fa3f9395d86b  plans/README.md
+cc84132c078005c414f74d7163fc4a270aa0216eed1eb48693a97957fc1cb583  plans/README.md
 d4d58db980d107ce91305e6dd7d203e8e72413277381f5c39ca6c09d8f9e4c4f  plans/d106-funding-classification/D106-funding-classification.md
 b35f174684ba72fbeebb9318594f8a0d198a5841799f322b83054eef75eca0d6  plans/d106-funding-classification/freetsa/D106-funding-classification.md.tsq
 95f764813d5165e46fcd943253fb9f5158672d825efeac8fc49bba132a67cb05  plans/d106-funding-classification/freetsa/D106-funding-classification.md.tsr
@@ -154,6 +154,18 @@ ac1421a98ff571c8eb5774caa12badcfa671a7065ac5bc593e61a11c0604e7d9  plans/d96-cs1-
 3db1bbff5c2a8788d726f8a40fc3646b3483e7243d57c7ddd1b1938519d4f930  plans/held-back/c1-seal/opentimestamps/C1-SEAL.md.alice.btc.calendar.ots
 12ac2e96f2dbdd5ee14228e3001fe920b708d4d3a20d5671936ba73f3456dbdf  plans/held-back/c1-seal/opentimestamps/C1-SEAL.md.b.pool.ots
 97a3cff1a002f43ebe1c5c8e75d16865c7fa5d14b3640409a7832fe03aafe45f  plans/held-back/c1-seal/opentimestamps/C1-SEAL.md.bob.btc.calendar.ots
+84c50531ef9b968546766f0fd15a0dd5dc36c9756793332ae129996a7485f672  plans/held-back/dp2-commit/SCREENED_LIST.csv.a.pool.ots
+e64ddbed98e023043914b2d0f83ec880a7bca4cd17f54f17d82b6b3c9599fff1  plans/held-back/dp2-commit/SCREENED_LIST.csv.alice.btc.calendar.ots
+388b6bd265c9b4542ea8dfebdee36cd8883e18b710b96f41fb7051160a7ba653  plans/held-back/dp2-commit/SCREENED_LIST.csv.b.pool.ots
+3217dd6afcdd29d5a69e4e177ebacbef36f100f2664bafac57824aad63c7ae65  plans/held-back/dp2-commit/SCREENED_LIST.csv.bob.btc.calendar.ots
+b3d327fa550e66604e8683e384d8f369f7c4f6eda0949226a9979b14327b13e5  plans/held-back/dp2-commit/SCREENED_LIST.csv.tsq
+072f6f10d30ec7760d008dd4fbe362020f859e5daa189e1fb1d5b21b398d1864  plans/held-back/dp2-commit/SCREENED_LIST.csv.tsr
+3e1fb14ee75a75ff85cdb0d4031c7b57d2f3aaed4ee25b5ecb138ad8e76d7d56  plans/held-back/dp2-commit/SCREEN_RECORD.json.a.pool.ots
+234775870fef58adc2fc98496c2f5d03a31eb40ff65f8b28c2c29b8406e9c377  plans/held-back/dp2-commit/SCREEN_RECORD.json.alice.btc.calendar.ots
+f2bc60cbdf2da3b988286e2405d627fca79d42864e60831e9dcce6a3147cecba  plans/held-back/dp2-commit/SCREEN_RECORD.json.b.pool.ots
+0bd7aac29e82091da779df487827ce655aff5950943815c28ab839b9377db469  plans/held-back/dp2-commit/SCREEN_RECORD.json.bob.btc.calendar.ots
+b01a6a0bb551f9f017df050994fab546e6dc4e81f85cf0dbc0db099201ee1368  plans/held-back/dp2-commit/SCREEN_RECORD.json.tsq
+8704e1da4359d9e51a5d9d2845999101f447c961ab7538c972e6f68ec5e9e2c9  plans/held-back/dp2-commit/SCREEN_RECORD.json.tsr
 6ac557de7fb297555303c6f568c3607dd3d000268776f0bf0355961f9c06262c  plans/held-back/m1-pilot/chain-head-0d63e5a7401376ba/CHAIN_0d63e5a7401376ba.jsonl.a.pool.ots
 3757f57cad0ac137e9a3698eee85ddeb4aa0db9bbd194fab4329c942f3829f5c  plans/held-back/m1-pilot/chain-head-0d63e5a7401376ba/CHAIN_0d63e5a7401376ba.jsonl.alice.btc.calendar.ots
 7fe5b06d89d59e8f28e178d4a23f61fc4648ddc07943fd6f700d4900c266c51a  plans/held-back/m1-pilot/chain-head-0d63e5a7401376ba/CHAIN_0d63e5a7401376ba.jsonl.b.pool.ots

@@ -9,7 +9,7 @@ ots info opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 ots verify -f dp2-prereg.md opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 ```
 
-**Some Bitcoin proofs are shipped as the calendars' pending files:** D107, D108 and D106 (submitted 2026-11-29), D91, and D94–D96 (see their rows; their block heights come from our upgrade check). `ots upgrade <file>.ots` fetches the confirmation from the calendar and completes the proof. **Two of the tests in the table below have now produced results:** AG1 (D79, in [`results/ag1/`](../results/ag1/)) and teaching run 5 (D76, in [`results/run5/`](../results/run5/)). Discovery pilot 2 (D83, D88) has not run yet, and the three mathematics rules are not yet fully in use. The plans are published so that you can check that results were scored by the rules written in advance.
+**Some Bitcoin proofs are shipped as the calendars' pending files:** D107, D108 and D106 (submitted 2026-11-29), D91, and D94–D96 (see their rows; their block heights come from our upgrade check). `ots upgrade <file>.ots` fetches the confirmation from the calendar and completes the proof. **Two of the tests in the table below have now produced results:** AG1 (D79, in [`results/ag1/`](../results/ag1/)) and teaching run 5 (D76, in [`results/run5/`](../results/run5/)). Discovery pilot 2 (D83, D88) has screened its candidates and committed the screened list ([below](#dp2-committed-screened-list)); its draw and predictions are still to come. The three mathematics rules are not yet fully in use. The plans are published so that you can check that results were scored by the rules written in advance.
 
 **Known labels in these sealed texts.** Sealed files can't be edited, so here are the corrections to labels inside them. Each plan's FreeTSA time is the authority for when it was fixed.
 
@@ -25,6 +25,7 @@ ots verify -f dp2-prereg.md opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 | D91 (C1 text) | decision 5: seal before the AI for Science application | the application is deferred by the project lead until the system has been tested further (D108); nothing has been sent |
 | D76 (run 5) | item 3: teacher "at temperature 0", learner and auditors "at temperature 1.0"; pin "harness 0.5.1 `HARNESS.sha256` `348db5fa…`" | no temperature field for any role (the model's default); harness 0.5.2, `HARNESS.sha256` `335659cb…` (D123, [below](#d123-temperature-amendment)) |
 | D83 (DP2) | §9: "temperature 0 for every harness role"; "Harness: `te_api.py` sha256 `8807790d…`" | no temperature field (the model's default); client `te_api_r2.py` `10668134…` (D123) |
+| D83 (DP2) | §3.3: "h = 977740" | the list was not committed by then (it was committed on 4 December UTC), so h moved by §3.3's own rule to "the first block at least 300 blocks after the commit". We count from the block that confirmed the commit's Bitcoin proofs, 978706; this is the later of the possible readings, since the chain tip at the commit's FreeTSA time was lower. So **h = 979006** ([below](#dp2-committed-screened-list)) |
 | D88 (DP2 runner) | runner "v4.1 … `247ab47a…`"; client "`api/te_api.py` … `8807790d…`"; "temperature 0" | runner v4.2 `cc5e98cc…`; client `te_api_r2.py` `10668134…`; no temperature field (D123) |
 
 | Decision | Folder | What it is, in plain words | FreeTSA time (UTC) | Bitcoin blocks |
@@ -78,6 +79,19 @@ Each held-back folder holds the four `.ots` proofs, the FreeTSA reply (`.tsr`) a
 - **Before the first real call.** One logged test call to the model with no temperature field before DP2's first real step (made on 2 December: accepted), and a fresh dry run before run 5 (done).
 - **Why the sealed text is held back.** The sealed text says it is to be published in this release; it is held back instead because it cites details of the M1 mathematics pilot, which is still running. It will be released with the pilot's files. Its fingerprint is `1b10f6f7a6d0796e940c6ea321531bb52116710a1c2acc3f7683ae6832473592` (whole file; its seal line is `258cfff41f05e9c114c081742a1dcda7fcbddc6a19042db06b9db53e1b263224`), recorded in the record chain when it was ratified (next section).
 
+## DP2: committed screened list
+
+DP2's screen (plan D83, §3.2) finished on 3 December 2026 (Pacific time; the list was committed at 03:12 UTC on 4 December): **33 pending Registered Reports passed**. Before the random draw, the plan requires the screened list to be committed: fingerprinted and timestamped before the block that seeds the draw is mined (§3.3). The list and the screen record (each target's "Supported if" line, quoted decision rule and protocol-extract fingerprint) are **held back until DP2's predictions are sealed**, because they point to the studies being forecast. Their fingerprints and proofs are published now, so anyone can later check that the list used for the draw is the one committed here.
+
+| File (held back) | SHA-256 | FreeTSA time (UTC) | Bitcoin block (all four calendars) |
+|---|---|---|---|
+| `SCREENED_LIST.csv` (33 PCI RR record ids, ascending) | `d075cd8902858227e32c75c1b4633f1b8d9e6b38b965b868c96a02db6d2645f1` | 2026-12-04 03:12:22 | 978706 |
+| `SCREEN_RECORD.json` | `cc269ee00264751222eaba8bafa5c1ea1bb1e37a18be04b234db68cc92bca1e3` | 2026-12-04 03:12:27 | 978706 |
+
+- **Draw block:** h = 978706 + 300 = **979006**. Its hash, read from two explorers at 6 or more confirmations (both must agree), seeds the pinned draw script `dp2_draw.py` (`408f1422…`), which assigns 12 targets.
+- **Proofs:** [`held-back/dp2-commit/`](held-back/dp2-commit/): the FreeTSA request and reply, and each calendar's pending OpenTimestamps file, which `ots upgrade` completes. Block heights are from our upgrade check (merkle roots compared against explorers).
+- **Decisions:** three decisions taken during the survey and screen (D124–D126) are released with the DP2 files.
+
 ## Held back: records fixed through the record chain
 
 Some records are timestamped indirectly: their fingerprints are entered in the project's append-only record chain (the chain also used by the M1 pilot, so it is held back while the pilot runs), and the chain file is timestamped after each entry. Each later chain file contains every earlier entry. [`held-back/record-chain/`](held-back/record-chain/) holds the proofs for these chain files: the FreeTSA reply and request, and the four calendars' pending OpenTimestamps files, which `ots upgrade` completes. The block heights come from our upgrade check, with each block's merkle root compared against two block explorers. When the chain is released, you can check that each file below is listed in it, before the time shown.
@@ -87,7 +101,7 @@ Some records are timestamped indirectly: their fingerprints are entered in the p
 | `chain-head-26c8a381748ce502` | D123 ratified (the amendment's fingerprint above) | `26c8a381748ce5028f3963595fe8d06e1f71389e16ae1a36d2cfb3972a8aa4ac` | 2026-12-02 20:52:11 | 978523 |
 | `chain-head-1f034392bb2f6483` | Run 5's run plan sealed (`RUN_PLAN.md`, `3a18e8cd87aa5cda991ff4c736c03fc1d4037575897117c6f91718ed7a5cdfde`), before the draw | `1f034392bb2f6483d2a5c439393a291212d5cd4e2fa93d5c825b357fcf2aebbc` | 2026-12-02 21:16:34 | 978523 |
 | `chain-head-ff19d306988129a2` | Run 5's sample drawn: the lesson plan (`plan.json`) and the answer key's fingerprint | `ff19d306988129a298249dbea099277afddae2236cc0bb5bd62a32fcdd1a557c` | 2026-12-02 21:17:25 | 978525 (a.pool, alice), 978526 (b.pool, bob) |
-| `chain-head-b85a9746e5076653` | Run 5's errors planted, before the audit: the fingerprints of all 90 lessons and of the planted edits | `b85a9746e50766538232f9fcb15e5c40709101d25c19e8ad9469c6d8b7e9c101` | 2026-12-03 00:04:34 | pending at release |
+| `chain-head-b85a9746e5076653` | Run 5's errors planted, before the audit: the fingerprints of all 90 lessons and of the planted edits | `b85a9746e50766538232f9fcb15e5c40709101d25c19e8ad9469c6d8b7e9c101` | 2026-12-03 00:04:34 | 978543 (a.pool, alice), 978545 (b.pool, bob); pending at release 8, added in release 9 |
 
 ## The funder-parity check (C1): sealed 2026-11-29 (D108)
 

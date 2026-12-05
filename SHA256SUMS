@@ -12,7 +12,7 @@ e74d098676131b90400520f031756b796207b837b39e8187159e2d6a53992b9d  examples/pp1-c
 4a7d108320077930fb30cd074cff17189614b9a91564b37083c9660b01728adc  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.alice.btc.calendar.ots
 35019c7b4f077613b5d8dbd8802ed5accec2da3dc73352794035f5f2f4ec2a4a  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.b.pool.ots
 39d6a88e897d68682fcb0f244c550a87a44932128493146f24751e6338c8812b  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.bob.btc.calendar.ots
-cc84132c078005c414f74d7163fc4a270aa0216eed1eb48693a97957fc1cb583  plans/README.md
+bceece63501d8c48b7e1f923b75b567bed23dfe8ce4d0874aff566d95dd64eaf  plans/README.md
 d4d58db980d107ce91305e6dd7d203e8e72413277381f5c39ca6c09d8f9e4c4f  plans/d106-funding-classification/D106-funding-classification.md
 b35f174684ba72fbeebb9318594f8a0d198a5841799f322b83054eef75eca0d6  plans/d106-funding-classification/freetsa/D106-funding-classification.md.tsq
 95f764813d5165e46fcd943253fb9f5158672d825efeac8fc49bba132a67cb05  plans/d106-funding-classification/freetsa/D106-funding-classification.md.tsr
@@ -34,6 +34,8 @@ fc1ff399d773512a54dd91195bd94d87e9ecca333408b3ca9dff0de1aee552b6  plans/d107-fun
 197004d8530c6f48bb38e4a057140ac4ad0a2325a32f6a7669f9433957171f02  plans/d107-funding-register-c2/opentimestamps/REGISTER-v2.1.md.alice.btc.calendar.ots
 3b7594d972791da39c15ae743d21b273d5a338a794c2f7e5417ce723e27a5b88  plans/d107-funding-register-c2/opentimestamps/REGISTER-v2.1.md.b.pool.ots
 07c0264b0a4fcd765cd3be35e9c9787c7135b1e8f083fc55e76dde7c14d78bc6  plans/d107-funding-register-c2/opentimestamps/REGISTER-v2.1.md.bob.btc.calendar.ots
+c16158f5a93012e86c4806f3104067173220a1a59ccc187d0215ce1c76a99e7f  plans/d127-disputes-policy/disputes-right-of-reply-D127.md
+2360b231bd6aebee1df33eb25fbdee3f89c7084a45147d6098ac0c889cece5a9  plans/d129-teaching-ta1/teaching-amendment-TA1-D129.md
 c54000e7635324f872fc684891262a8cb4b3a86b539e228f7e217b2a300895a1  plans/d59-funding-independence/d59_proposal.md
 84126ead199787d2644bb320876b9ac75af0fcd2f026b691a383f9586814cef0  plans/d76-teaching-run5-a2/freetsa/run5-amendment-a2.md.tsq
 c4dc46f18caf4b94d29a87081a611c776d3c6cbf1507b30f697df2e6b1529cfa  plans/d76-teaching-run5-a2/freetsa/run5-amendment-a2.md.tsr
@@ -274,6 +276,18 @@ c2bb0df222dded81b9aa82e0c80e4d2942d3b022fca357996d3141c61080884d  plans/held-bac
 c25ec4cf921a01e94a628d03b2f3c29fc47d2dcf39663dc1c7fcea9489b5ba6d  plans/held-back/record-chain/chain-head-26c8a381748ce502/CHAIN_26c8a381748ce502.jsonl.bob.btc.calendar.ots
 f3bea79283f9142ab1560c23ea16ec1b711740cc98bac4e5da02c8b42d794e1a  plans/held-back/record-chain/chain-head-26c8a381748ce502/CHAIN_26c8a381748ce502.jsonl.tsq
 e670a0816aceaa28338fb80fa4c338da90311799887fa420ef7cda84a099065f  plans/held-back/record-chain/chain-head-26c8a381748ce502/CHAIN_26c8a381748ce502.jsonl.tsr
+b1ae433e1fba3f2560464dc810b8108287710ef48743cbe2f90c4670ef4f4520  plans/held-back/record-chain/chain-head-a5a6b0584da414ae/CHAIN_a5a6b0584da414ae.jsonl.a.pool.ots
+a83d2a34241516550e7576e730a12e9afaaa899ea9785d1672daa1e018bc23ee  plans/held-back/record-chain/chain-head-a5a6b0584da414ae/CHAIN_a5a6b0584da414ae.jsonl.alice.btc.calendar.ots
+ff635daa2018033853cd1fbff36249166283ea4e95a9c34d04ce2f9b676e0893  plans/held-back/record-chain/chain-head-a5a6b0584da414ae/CHAIN_a5a6b0584da414ae.jsonl.b.pool.ots
+9c2c1ad354478c485c027efaea385910f2affd5290594fee0384d433d91c35e7  plans/held-back/record-chain/chain-head-a5a6b0584da414ae/CHAIN_a5a6b0584da414ae.jsonl.bob.btc.calendar.ots
+bcee3750a698affdf6205abbb7958a97d542951c01b41b17c25872d0de25b402  plans/held-back/record-chain/chain-head-a5a6b0584da414ae/CHAIN_a5a6b0584da414ae.jsonl.tsq
+8887d444fa64d1386cbbf355fd64670b43d5905d9181ee43134a2d95ad6b2607  plans/held-back/record-chain/chain-head-a5a6b0584da414ae/CHAIN_a5a6b0584da414ae.jsonl.tsr
+f20d27ca3d2c4e9ca9356725c1995b997658ff66d4a6d4a749ed17ffa29c5fed  plans/held-back/record-chain/chain-head-ae49d30b4880b423/CHAIN_ae49d30b4880b423.jsonl.a.pool.ots
+89d7c6d01f0cea362496b086c7154554614d136a9b266300406d014e521abf12  plans/held-back/record-chain/chain-head-ae49d30b4880b423/CHAIN_ae49d30b4880b423.jsonl.alice.btc.calendar.ots
+c21158a2d2492334b3218296e04515244c77412811372ad60f4099127f3ae9b5  plans/held-back/record-chain/chain-head-ae49d30b4880b423/CHAIN_ae49d30b4880b423.jsonl.b.pool.ots
+41095f4c4e2c0efe1c51e6933e0ccecfa26a907bbf1644779a60336f81af1b93  plans/held-back/record-chain/chain-head-ae49d30b4880b423/CHAIN_ae49d30b4880b423.jsonl.bob.btc.calendar.ots
+4e89324f5960e5f9bee95b50819224bc6bdc1d0d68bf51db6c16b929136d0f26  plans/held-back/record-chain/chain-head-ae49d30b4880b423/CHAIN_ae49d30b4880b423.jsonl.tsq
+4dc4840239b54fd458eff47cba0e42844564f3e8d04de57892b0e67d9145b70d  plans/held-back/record-chain/chain-head-ae49d30b4880b423/CHAIN_ae49d30b4880b423.jsonl.tsr
 6d4688f5cd19eccd0c3be52dfeabcccf53dd685b4b06f977ca302cdeca2777c8  plans/held-back/record-chain/chain-head-b85a9746e5076653/CHAIN_b85a9746e5076653.jsonl.a.pool.ots
 f57323d86c6005cb855c966839910b91bffb507730f580f1e21e1bd9fb796ac7  plans/held-back/record-chain/chain-head-b85a9746e5076653/CHAIN_b85a9746e5076653.jsonl.alice.btc.calendar.ots
 fee761bcc38bfd9b4762929a385504513b668d4e8565ec2a1dba19cdae78ccf3  plans/held-back/record-chain/chain-head-b85a9746e5076653/CHAIN_b85a9746e5076653.jsonl.b.pool.ots

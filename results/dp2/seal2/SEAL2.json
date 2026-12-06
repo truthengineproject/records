@@ -1,0 +1,414 @@
+{
+ "study": "DP2 (prereg dp2-prereg.md, seal 1)",
+ "seal": 2,
+ "made_utc": "2026-12-06T15:17:28+00:00",
+ "inputs_sha256": {
+  "PREDICTIONS.json": "c5dc215222455ba524867e389bb0d0c547b0f33128d9711a8ac1f3fde357b567",
+  "skeptic_blind RESULTS": "96818211438176357d7a00abdf48c86f797a79f1a5f2a9d9ee1f78dc2bd7e215",
+  "skeptic_informed RESULTS": "e0b99597240bc7990ea3ea1cb49b361b5a1d8fb07b1767e5f50154f26707f8ff",
+  "rescue RESULTS": "977cfe98d5dd21af0a11de02af5344d801dd51a196886fd9b504280cbaf3c387",
+  "leak check": "46e354461a4f6caaec2450e0ed722ce0ea41228227950d97b49c21915955fd62"
+ },
+ "form_criterion": {
+  "needed": 6,
+  "counted_passing": 5,
+  "met": false
+ },
+ "decisions": [
+  "D138 (1271 replaced by 1594 before its session)",
+  "D139 (recall_post review, no flags)",
+  "D140 (1006 dropped, results public, screen miss)"
+ ],
+ "targets": {
+  "PCIRR-150": {
+   "title": "Justice in the Eye of the Beholder: How Comparison Framing Affects the Perception of Global Inequality Through Social Emotions and Justice Sensitivity",
+   "protocol_url": "https://osf.io/pgyvw",
+   "supported_if": "Supported if the framing effect is significant at the 5% level, with magnitude d > .10, in the predicted direction (inequality seen as less legitimate when low-income countries are the focus of the comparison).",
+   "decision_rule_quote": "We will set all our tests at the 5% significance level. [...] we will interpret significant effects as statistical evidence from a magnitude of d > .10 ( r > .05, η 2 > .003 .) [...] We will interpret our results as disconfirming Hypothesis 1 if the framing effect fails statistical significance ( p > .05) or if we observe a framing effect in the reverse direction. We reject Hypothesis 1 in the case of null effects of framing and effects in the opposite direction.",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=150 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.25,
+    "follows_from": "H1",
+    "departure": "below",
+    "second_prediction": {
+     "test": "Hypothesis 2 (Table 6 row 2): frame x size interaction on perceived legitimacy, with a stronger disadvantage-focus effect in the large-inequality condition, significant at .05",
+     "p_supported": 0.2
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.4
+   },
+   "skeptic_informed": {
+    "p_supported": 0.4
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "not counted: failed Rescue Auditor R2",
+   "counted": false
+  },
+  "PCIRR-926": {
+   "title": "Impact of Acute Stress Exposure on Reactivity to Loss of Control Over Threat",
+   "protocol_url": "https://osf.io/dca3g",
+   "supported_if": "Supported if, compared with the no-stress group, the stress group shows statistically significant increases in salivary cortisol (t85 to t95), in sAA and systolic and diastolic blood pressure (t60 to t75), and in perceived stress (t60 to t75).",
+   "decision_rule_quote": "If participants from the stress group show statistically significant: (a) increase in salivary cortisol between timepoints t85 and t95, (b) increase in sAA, systolic and diastolic blood pressure between timepoints t60 and t75 and (c) increase in perceived stress rating from before (t60) to after the loss-of-control task (t75) compared to participants from the no-stress group, H1 will be corroborated.",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=926 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.07,
+    "follows_from": "H1",
+    "departure": "below",
+    "second_prediction": {
+     "test": "H1 sAA component alone: significant group x timepoint (t60, t75) interaction on salivary alpha-amylase with greater increase in the stress group",
+     "p_supported": 0.25
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.55
+   },
+   "skeptic_informed": {
+    "p_supported": 0.06
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "counted",
+   "counted": true
+  },
+  "PCIRR-210": {
+   "title": "How long does it take to form a habit?: A Multi-Centre Replication",
+   "protocol_url": "https://osf.io/bj9r2",
+   "supported_if": "Supported if at least three of the four research sites yield 95% confidence intervals containing values between 56 and 76 days.",
+   "decision_rule_quote": "We will use the majority rule to determine if the original finding of 66 days for habit formation is reliable and generalizable. If at least three out of four research sites yield 95% confidence intervals containing values between 56-76 we will conclude that the finding is replicated. Conversely, if more than one research site's 95% confidence interval does not fall within 56-76, this means that the finding is not replicated.",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=210 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.5,
+    "follows_from": "H1",
+    "departure": "above",
+    "second_prediction": null
+   },
+   "skeptic_blind": {
+    "p_supported": 0.48
+   },
+   "skeptic_informed": {
+    "p_supported": 0.47
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "R4": false
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "not counted: failed Rescue Auditor R2,R4",
+   "counted": false
+  },
+  "PCIRR-416": {
+   "title": "Cross-cultural relationships between music, emotion, and visual imagery: A comparative study of Iran, Canada, and Japan [Stage 1 Registered Report]",
+   "protocol_url": "https://osf.io/zdnkm",
+   "supported_if": "Supported if the CLMM contrast shows significantly higher emotional arousal for high- than low-tempo excerpts (p < .025) within each of the three cultural groups (Iran, Japan, Canada).",
+   "decision_rule_quote": "If our predicted effect is significant in a contrast within each of the three cultural groups, we will conclude that tempo-arousal relationships are cross-culturally general. Otherwise, our results will be inconclusive (as equivalence testing is not feasible for our team using our CLMM analysis framework).",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=416 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.85,
+    "follows_from": "H1",
+    "departure": "above",
+    "second_prediction": {
+     "test": "Hypothesis 2 (Table 1 row 2): CLMM contrast shows significantly higher visual-imagery density for high- than low-tempo excerpts (p < .025) within each of the three cultural groups.",
+     "p_supported": 0.55
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.85
+   },
+   "skeptic_informed": {
+    "p_supported": 0.8
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "not counted: failed Rescue Auditor R2",
+   "counted": false
+  },
+  "PCIRR-1006": {
+   "title": "Investigating role-independence of internal references in cross-modal magnitude productions",
+   "protocol_url": "https://osf.io/24m3g",
+   "supported_if": "Supported if the Bayes-factor model comparison gives a test decision for equality of the internal reference parameters (Eq. 6), i.e. for the role-independent model.",
+   "decision_rule_quote": "Analysis Plan: \"Model compari-son using Bayesfactors.\" Interpretation: \"A test decision for the equal-ity of the references implies role-independent references. A test deci-sion against the equality of the ref-erences implies role-dependent ref-erences. If the test outcome is in-decisive, the data does not containenough information about the role-dependence of the references.\"",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=1006 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.22,
+    "follows_from": "H1",
+    "departure": "below",
+    "second_prediction": {
+     "test": "H2 (design table row 2): cross-modal commutativity of magnitude productions holds per Bayesian interval testing",
+     "p_supported": 0.55
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.35
+   },
+   "skeptic_informed": {
+    "p_supported": 0.25
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "dropped: results public on OSF before the Scientist session (screen miss, D140); counts as a failure; not scored",
+   "counted": false
+  },
+  "PCIRR-1594": {
+   "title": "Brain activation during arithmetic fact retrieval in higher age",
+   "protocol_url": "https://osf.io/9drt2",
+   "supported_if": "Supported if older adults show stronger activation of the fact retrieval network than younger adults.",
+   "decision_rule_quote": "Greater involvement of the fact retrieval network: Older adults show stronger activation of the fact retrieval network than younger adults. => confirms hypothesis Similar involvement: Older and younger adults show similar brain activation; no differences between the age group. => disconfirms hypothesis Less involvement of the fact retrieval network: Older adults show less activation of the fact retrieval network than younger adults. => disconfirms hypothesis",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=1594 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.57,
+    "follows_from": "H1",
+    "departure": "above",
+    "second_prediction": {
+     "test": "Row 1a (behavioural positive control): more self-reported fact retrieval in older than younger adults (main effect of age in ANOVA)",
+     "p_supported": 0.75
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.3
+   },
+   "skeptic_informed": {
+    "p_supported": 0.45
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "not counted: failed Rescue Auditor R2",
+   "counted": false
+  },
+  "PCIRR-442": {
+   "title": "The role of positive and negative emotions on multiple components of episodic memory (“what”, “when”, “in which context”) in older compared to younger adults: a pre-registered study",
+   "protocol_url": "https://osf.io/z4e8j",
+   "supported_if": "Supported if the quadratic valence contrast (emotional vs neutral images) on item-memory responses is significant, at any of the three sequential-analysis stages, in both young and older adults.",
+   "decision_rule_quote": "Hypothesis H1-a will be confirmed if we observe a significant effect of the quadratic contrast applied to valence in any of the three stages of sequential analyses performed on responses in the item memory task in both young and older adults.",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=442 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.85,
+    "follows_from": "H1",
+    "departure": "above",
+    "second_prediction": {
+     "test": "H1-b: age x linear valence contrast interaction (age-related positivity effect in item memory)",
+     "p_supported": 0.25
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.77
+   },
+   "skeptic_informed": {
+    "p_supported": 0.8
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": false,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "not counted: failed Rescue Auditor R2",
+   "counted": false
+  },
+  "PCIRR-864": {
+   "title": "The Importance of Long- and Short-Acting Pharmacological Treatment Options for Time Use and Quality of Life in Individuals with Opioid Use Disorder: An Observational, Cross-Sectional, Survey-Based Study",
+   "protocol_url": "https://osf.io/vbpjg",
+   "supported_if": "Supported if the latent profile analysis model-selection procedure picks a multi-profile model (more than one time-use profile), not the single-profile model, as the optimal model.",
+   "decision_rule_quote": "H1 will be accepted if the LPA model selection algorithm indicates a multi-profile model as the optimal model. [...] H1 will be rejected if the LPA model selection algorithm indicates the single-profile model as the optimal model.",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=864 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.86,
+    "follows_from": "H1",
+    "departure": "above",
+    "second_prediction": {
+     "test": "Selected optimal model has 3 or more profiles (not just 2), under the same LPA procedure",
+     "p_supported": 0.6
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.9
+   },
+   "skeptic_informed": {
+    "p_supported": 0.8
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "counted",
+   "counted": true
+  },
+  "PCIRR-2331": {
+   "title": "The Effects of Carrier Frequency on Cutaneous Sensation and Blinding in Temporal Interference Stimulation",
+   "protocol_url": "https://osf.io/xm69a (registration 2026-11-20); https://osf.io/download/6b0021741f253650f0e0bea4/ viewed via https://mfr.osf.io/render?url=https://osf.io/download/6b0021741f253650f0e0bea4/?direct%26mode=render",
+   "supported_if": "Supported if the repeated-measures ANOVA shows a significant (two-tailed α = .05) main effect of carrier frequency on sensation ratings, with post-hoc comparisons showing lower ratings at higher carrier frequencies.",
+   "decision_rule_quote": "A significant main effect of carrier frequency, with post-hoc comparisons showing lower ratings at higher frequencies, would support the hypothesis that carrier frequency influences perceived sensation during active TIS. [3.1:] We will perform two-tailed statistical tests with α = .05 for each confirmatory analysis.",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=2331 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.82,
+    "follows_from": "H1",
+    "departure": "above",
+    "second_prediction": {
+     "test": "H1 current-intensity confirmatory test: significant main effect of current intensity with higher ratings at 3 mA than 2 mA.",
+     "p_supported": 0.9
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.75
+   },
+   "skeptic_informed": {
+    "p_supported": 0.8
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": false,
+    "R2": true,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "not counted: failed Rescue Auditor R1",
+   "counted": false
+  },
+  "PCIRR-1090": {
+   "title": "Effect of Traffic Separation and Nature Integration on Affect and Cerebral Oxygenation During Active Transport: An Immersive Virtual Reality and Multi-Study Design",
+   "protocol_url": "https://osf.io/j7ntd (file viewer: https://mfr.osf.io/render?url=https://osf.io/download/698317a2f882c99e55a6f56c/?direct%26mode=render)",
+   "supported_if": "Supported if the LMM test of mean affective valence across conditions (NS < S < SN) is significant (p < .050) and the perceived difference score between the conditions is ≥ 4.",
+   "decision_rule_quote": "The hypothesis will be accepted if the sta-tistical test is sig-nificant ( p < .050) and the perceiveddifference score be-tween the condi-tions ≥ 4.",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=1090 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.6,
+    "follows_from": "H1",
+    "departure": "above",
+    "second_prediction": {
+     "test": "H3 (Study 1): lower dlPFC oxygenation (delta HbO2) NS > S > SN, significant LMM",
+     "p_supported": 0.25
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.45
+   },
+   "skeptic_informed": {
+    "p_supported": 0.4
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "counted",
+   "counted": true
+  },
+  "PCIRR-1035": {
+   "title": "How curiosity enhances hippocampus-dependent learning across late childhood and early adolescence",
+   "protocol_url": "https://osf.io/dwy6c",
+   "supported_if": "Supported if the Bayesian mixed-effects model gives Bayes factors > 10 for both expected effects: the curiosity benefit on recall and the age × IPE interaction.",
+   "decision_rule_quote": "\"Bayes factors > 10 will be considered compelling evidence for a meaningful effect, while Bayes factors < .10 will be considered compelling evidence for the absence of an effect. Bayes factors not meeting these criteria will still be interpreted, but our Stage 2 submission will specify that criteria for compelling evidence were not met.\"",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=1035 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.15,
+    "follows_from": "H1",
+    "departure": "below",
+    "second_prediction": null
+   },
+   "skeptic_blind": {
+    "p_supported": 0.25
+   },
+   "skeptic_informed": {
+    "p_supported": 0.2
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "counted",
+   "counted": true
+  },
+  "PCIRR-1212": {
+   "title": "The role of mental imagery, sensory sensitivity, and schizotypy in visual ambiguity: A multi-lab collaborative online study",
+   "protocol_url": "https://osf.io/d87bu",
+   "supported_if": "Supported if all imagery groups (aphantasics, typical imagers, hyperphantasics) are equally prone to afterimages, i.e. the Bayes factor gives confirmatory evidence for the null of no group difference in afterimage susceptibility (BF01 > 3).",
+   "decision_rule_quote": "The hypothesis would be supported if all imagery groups are equally prone to afterimages. [p.22, Outcome interpretation] ... support for, or rejection of, the hypotheses will be based on BFs only. 3 < BF10  < 10 will be counted as moderate confirmatory evidence for the alternative hypothesis, and 3 < BF01  < 10 will be counted as moderate confirmatory evidence for the null hypothesis. BFs > 10 will be counted as strong evidence. Any other pattern of results will be counted as inconclusive. [p.19]",
+   "results_source": "the first recommended Stage 2 at PCI RR (https://rr.peercommunityin.org/articles/rec?id=1212 and its Stage 2 record), or failing that the published journal version",
+   "scientist": {
+    "p_supported": 0.57,
+    "follows_from": "H1",
+    "departure": "above",
+    "second_prediction": {
+     "test": "Task 1a afterimage intensity multiple regression: PSI-Q imagery vividness positively predicts mean afterimage intensity rating (BF10 > 3).",
+     "p_supported": 0.85
+    }
+   },
+   "skeptic_blind": {
+    "p_supported": 0.47
+   },
+   "skeptic_informed": {
+    "p_supported": 0.55
+   },
+   "base_rate": 0.44,
+   "rescue": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true
+   },
+   "saw_results": "no",
+   "recall_post_flag": false,
+   "status": "counted",
+   "counted": true
+  }
+ }
+}

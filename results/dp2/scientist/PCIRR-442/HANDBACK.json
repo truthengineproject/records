@@ -1,0 +1,47 @@
+{
+ "target_id": "PCIRR-442",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "The core claim (emotional pictures are recognised better than neutral ones) is one of the more robust findings in memory research. Most of the apparent conflict comes from three sources. (1) Measurement: much of the 'emotional enhancement' in recognition is a liberal response bias (more 'old' responses to emotional targets and lures). Effects on discrimination (d') depend on delay, on whether encoding is incidental, and on how related the items are within each category; emotional sets are often more semantically related than neutral ones, which raises false alarms. Studies that report only hit rates, or only d', can disagree for this reason. (2) Valence asymmetry: negative, high-arousal pictures give large and reliable effects. Positive pictures give smaller and less consistent effects, especially when their arousal is lower than that of negative pictures. A pooled 'emotional' contrast hides this. (3) Ageing: the socioemotional-selectivity and positivity-effect literature predicts that the valence pattern shifts with age. Meta-analyses (e.g., Reed et al., 2014) find the age-by-valence interaction is modest and depends on whether processing is constrained. Amygdala-dependent enhancement for arousing items is largely preserved in older adults, but their overall d' is lower and their false alarms to emotional lures are higher. Evidence specific to this paradigm is thin: the parent paradigm (Palombo et al., 2021) tested only negative versus neutral images in young adults. It found a large negative-versus-neutral d' advantage (d about 1) after a 45-min delay with incidental encoding. Positive images and older adults have not been tested in this video-embedding paradigm. Also, the protocol's decision rule says only 'effect of the quadratic contrast on responses' in a probit GEE that includes target type as a factor. That effect could be read as a bias effect (main effect) or a d' effect (contrast x target type). Both usually favour emotional items.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "In this incidental-encoding, 45-min-delay paradigm, the item-memory advantage over neutral images is carried mainly by high-arousal negative images. It is large enough (on the order of Palombo et al.'s d about 1 for negative vs neutral) that the pooled quadratic contrast (pos + neg vs 2 x neutral) reaches significance in each age group even if positive images give little or no advantage. Its size scales with the arousal gap between emotional and neutral image sets.",
+   "defining_feature": "The normative arousal difference between the emotional (especially negative) image sets and the neutral image set used in the study.",
+   "independent_measure": "Normative arousal ratings (and valence ratings) of the selected images, plus the participants' own congruency and arousal norming where reported. These are set before and apart from any recognition outcome.",
+   "source_of_measure": "The image database norms used in the Stage 1 protocol's stimulus section (the pre-selected Sets 1 and 2 with matched content categories) and published normative ratings for those images."
+  },
+  {
+   "id": "H2",
+   "statement": "In older adults, the emotional advantage in discrimination is smaller than in young adults because false alarms to emotional lures rise. The quadratic effect in older adults will therefore show up more in response bias (more 'old' responses to emotional items) than in d'.",
+   "defining_feature": "Age group (screened, F-TICS-m >= 28) crossed with item status (target vs lure), which separates bias from discrimination.",
+   "independent_measure": "Age group membership and the target/lure status of each test item, both fixed by design before any outcome.",
+   "source_of_measure": "Stage 1 protocol sampling plan and item recognition procedure (Phase 2, old/new judgments with new distractor images)."
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.85,
+  "departure": "above",
+  "link_statement": "If the arousal gap in the image sets drives a large negative-versus-neutral advantage, the pooled quadratic contrast will be significant in each age group with 150 participants per group, even if positive images add little. This makes support much more likely than for a typical first RR hypothesis. Whether the rule is read as a bias effect or a d' effect matters little here, because both usually favour emotional items, so that ambiguity adds little risk."
+ },
+ "second_prediction": {
+  "test": "H1-b: age x linear valence contrast interaction (age-related positivity effect in item memory)",
+  "p_supported": 0.25
+ },
+ "against": {
+  "H1": "Any of these would count against H1: no reliable advantage for negative images over neutral ones in d' or hits in either age group; an emotional advantage that does not track the normative arousal gap between sets; or a quadratic effect that is significant only because positive images, not negative ones, are elevated.",
+  "H2": "Any of these would count against H2: older adults show an emotional d' advantage as large as young adults' with no greater emotional false-alarm (bias) effect; or the age difference in the emotional effect lies in hits rather than in lures."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "Palombo 2021 emotion item recognition temporal context memory videos images discrimination response bias",
+  "emotional enhancement recognition memory older adults d' versus liberal response bias IAPS meta-analysis"
+ ],
+ "urls": [
+  "https://mfr.osf.io/render?url=https://osf.io/download/66716270d835c439cc4cdd51/?direct%26mode=render (built-in browser, Stage 1 protocol, read via pdf.js text layer)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8641128 (WebFetch; Palombo et al., 2021, Psychological Science)"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "I read only the Stage 1 protocol (methods, analysis plan, design table) and a prior study (Palombo et al., 2021). Search result lists showed only titles and URLs, including the target's PCI RR recommendation page and a unige.ch archive link that I did not open. I saw no outcome of this study's pre-registered tests."
+}

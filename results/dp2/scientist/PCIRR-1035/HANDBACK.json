@@ -1,0 +1,38 @@
+{
+ "target_id": "PCIRR-1035",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "The scored test combines two effects with very different evidence behind them. (1) The curiosity benefit on recall is among the best-replicated effects in this field. In adults it appears across many trivia-paradigm studies (Gruber et al. 2014; Marvin & Shohamy 2016; Rueterbories et al. 2024, d around 1.5). In children it appears in Fandakova & Gruber (2021; N=60, ages 10-14, partial eta squared .31, trial-level estimate 0.35, CrI clearly above zero) and in van Schijndel & Jansen (2025; ages 10-12). Evidence here is not in conflict. (2) The age x IPE interaction (IPE = interest minus curiosity) comes from a single study of 60 participants. In that study it was weak and conditional. The group ANOVA age x interest interaction had p = .03. In the trial-level model, the three-way curiosity x IPE x age term had a CrI touching zero. The IPE x age effect held only for low-curiosity answers (CrI [0.00, 0.14], posterior probability .98) and not for high-curiosity ones. I found no independent replication of IPE-specific age effects. The evidence is thin because the interaction was found post hoc in one study and depends on a difference score that carries the measurement noise of both ratings. It is also a cross-level interaction with continuous age over a narrow four-year range, which needs much more power than a main effect. The replication has 80 recruited participants. Behavioural data may be less affected than imaging by the expected roughly 20% motion loss. Even so, that is about the same as the original N, and original effect sizes in small samples tend to be inflated. Informed priors taken from the original posterior help the curiosity main effect pass BF > 10 easily. They give a modest, near-zero-centred prior for the interaction, so a BF > 10 there needs a strong replication signal.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "In 10-14-year-olds the curiosity benefit on recall is an age-invariant within-person effect, but the age-dependence of the IPE benefit is unreliable. Its original detection depended on a small sample and on low-curiosity trials. Under a BF > 10 criterion with N of about 80, the curiosity main effect will reach compelling evidence and the age x IPE interaction will not, and will land in the inconclusive zone between 0.1 and 10.",
+   "defining_feature": "How strong and how replicated the prior evidence is for each component effect: several independent replications with large effects for curiosity, versus a single study with a CrI bordering zero and a conditional pattern for age x IPE.",
+   "independent_measure": "Posterior estimates and credible intervals for curiosity and the IPE x age terms in the original study, plus the count of independent replications of each effect in the published literature.",
+   "source_of_measure": "Fandakova & Gruber (2021), Developmental Science, PMC7618219 (trial-level Bayesian mixed models and ANOVAs); van Schijndel & Jansen (2025), JECP; Rueterbories et al. (2024), JoCN; Gruber et al. (2014). None of these use the target study's outcome data."
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.15,
+  "departure": "below",
+  "link_statement": "The test counts as supported only if both effects reach BF > 10. H1 holds that one of them, the age x IPE interaction, rests on a single weak, conditional finding and is underpowered at this sample size. That makes joint support less likely than the typical first hypothesis of a Registered Report, even though the curiosity component is very likely to pass."
+ },
+ "second_prediction": null,
+ "against": {
+  "H1": "H1 is contradicted if the age x IPE interaction reaches BF > 10 in this sample of about 80, especially if it also holds on high-curiosity trials. It is also contradicted if independent published studies show a reliable age-graded IPE or interest benefit across late childhood and adolescence. A curiosity main effect failing to reach BF > 10 would contradict H1's claim that the curiosity benefit is robust."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "Fandakova Gruber 2021 states of curiosity and interest enhance memory differently in adolescents and children",
+  "curiosity memory benefit meta-analysis trivia paradigm replication",
+  "information prediction error curiosity interest memory adults replication Marvin Shohamy reward prediction error trivia"
+ ],
+ "urls": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618219",
+  "https://pure.uva.nl/ws/files/227571589/1-s2.0-S0022096524003084-main.pdf",
+  "https://orca.cardiff.ac.uk/166279/8/jocn_a_02114.pdf"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "I opened only prior literature: Fandakova & Gruber 2021, van Schijndel & Jansen 2025 and Rueterbories et al. 2024. Before reading the third paper I checked that it was not this study (it is an adult ERP study from 2024). I did not open OSF, the PCI RR page, or any Stage 2 or results material. Search result listings showed no outputs of this target study."
+}

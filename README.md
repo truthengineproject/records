@@ -24,6 +24,7 @@ This repository is where you can check those promises for yourself.
 | [`results/phase1/`](results/phase1/) | The Phase 1 result reported in our first post: the evidence auditor against prediction markets and expert panels. |
 | [`results/ag1/`](results/ag1/) | AG1, the auditor-agreement test (plan D79): how reliably our AI auditor catches planted errors and agrees with itself. |
 | [`results/run5/`](results/run5/) | Teaching run 5 (plan D76): 80 lessons by the teaching agent, checked by three auditor passes, with 10 planted errors as a control. |
+| [`results/dp2/`](results/dp2/) | Discovery pilot 2 (plan D83): an AI Scientist's sealed predictions for 12 pending Registered Reports, with two sceptical forecasters and the base rate. Form criterion not met (5 of 12; 6 needed). |
 | [`CORRECTIONS.md`](CORRECTIONS.md) | The public corrections log. |
 | [`SHA256SUMS`](SHA256SUMS) | Fingerprints of every file in this repository. |
 

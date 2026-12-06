@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-12-06T14:48:51Z",
+  "osf_node": "au6pz",
+  "stage2_folder_found": true,
+  "stage2_folder_name": "Stage 2 Report - Institutional Support",
+  "stage2_folder_modified": null,
+  "stage2_folder_modified_note": "OSF API returns date_modified null for osfstorage folders (both in the parent listing and at /v2/files/6afc59510d221be4a8c3d9a5/). Node-level date_modified for au6pz is 2026-12-06T13:32:40.574624 (node metadata, not folder-specific).",
+  "stage2_items": [
+    {"name": "R code and data", "kind": "folder", "size": null, "modified": null}
+  ],
+  "stage2_items_note": "The subfolder 'R code and data' was NOT listed or opened (per limits on data folders), so its contents are unknown.",
+  "other_top_level_folders": ["First Survey Items Pre-Registration", "Sample Size Determination"],
+  "urls": [
+    "https://rr.peercommunityin.org/articles/rec?id=1271",
+    "https://api.osf.io/v2/nodes/au6pz/files/osfstorage/",
+    "https://api.osf.io/v2/nodes/au6pz/files/osfstorage/?page=2",
+    "https://api.osf.io/v2/nodes/au6pz/",
+    "https://api.osf.io/v2/nodes/ucmp7/",
+    "https://api.osf.io/v2/nodes/au6pz/files/osfstorage/6afc59510d221be4a8c3d9a5/",
+    "https://api.osf.io/v2/files/6afc59510d221be4a8c3d9a5/"
+  ],
+  "notes": [
+    "PCI RR page initially showed an automatic 'Making sure you're not a bot' interstitial that cleared on its own after waiting ~8s; nothing was clicked or solved.",
+    "OSF links found on the PCI RR page: osf.io/au6pz (files gzqye, krbgu, qhsjb; not opened) and osf.io/ucmp7 (API returned 404 Not found, likely a registration or private node).",
+    "Node au6pz title confirmed via API: 'Mental Health of PhD Students and its Associated Factors - A Programmatic Registered Report'.",
+    "The PCI RR page title read 'How do brilliance beliefs and institutional support impact PhD s...' (page title only; nothing else on the page was read).",
+    "Top-level listing also has 9 non-Stage-2 files (Stage 1 snapshot, Stage 1 manuscripts and revisions, response letters, tracked changes); names only, none opened."
+  ],
+  "opened_any_file_content": false
+}

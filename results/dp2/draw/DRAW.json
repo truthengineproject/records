@@ -1,0 +1,10 @@
+{
+ "height": 979006,
+ "block_hash": "0000000000000000000172c56a90e6e905d6f1f73f75fc490a1ead029b867932",
+ "list_sha256": "d075cd8902858227e32c75c1b4633f1b8d9e6b38b965b868c96a02db6d2645f1",
+ "n_screened": 33,
+ "n_assigned": 12,
+ "assignment_sha256": "f7da8de68019fcbf1f623c6d5a3e38593792bb239ce1b0ddf13160e31ea6dd25",
+ "python": "3.13.18",
+ "script_sha256": "408f142227806c6df9583a01f1a31fa1cba34cd18787800ac107ffc805fd398b"
+}

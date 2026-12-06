@@ -1,0 +1,34 @@
+{
+ "target_id": "PCIRR-1594",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "Direct evidence is thin: neuroimaging studies of arithmetic in older adults are few and small (the protocol cites prior samples of 12 or 34 per age group), mostly use multi-digit or strategy-switching tasks rather than single-digit fact retrieval, and report age effects mainly as extra frontal/parietal recruitment interpreted as compensation (e.g. Roquet, Hinault et al. 2018, MEG, n=14/group: more right frontal, superior temporal and left inferior parietal activity in older adults, nothing on the angular gyrus or retrieval). A lifespan fNIRS Registered Report from the same lab (Artemenko & Avcil) found fronto-parietal activation during arithmetic largely stable across age, and the group's behavioural work suggests arithmetic facts and procedures are preserved, with older adults retrieving larger problems that younger adults calculate. So the behavioural premise (more retrieval in older age) has some support, but the neural consequence has hardly been tested. The evidence also conflicts for three reasons that are about measurement rather than arithmetic. (1) The 'fact retrieval network' is a mixed set of regions: left AG is a default-mode hub that usually deactivates during arithmetic, so 'more involvement' in older adults can mean less deactivation, a well-replicated age effect (failure to suppress the default mode network) that has nothing to do with arithmetic. (2) Core left perisylvian semantic/language regions (IFG, STG) often show equal or reduced activation in older adults on semantic tasks, while over-recruitment appears outside the core network (Hoffman & Morcom 2018 meta-analysis). (3) Older adults are slower, so time-on-task and vascular differences in the BOLD signal inflate or deflate group contrasts depending on modelling. The result therefore depends on which regions carry the effect, and on whether less deactivation counts as more activation.",
+ "hypotheses": [
+  {"id": "H1", "statement": "The age effect within the fact retrieval network shows up mainly in its default-mode-network parts (left AG, PGp/PGa), as older > younger driven by less task-induced deactivation, not by positive retrieval-related activation. It appears for all four operations because it does not depend on the problem being retrieved.", "defining_feature": "Region membership in the default mode network, fixed before data collection", "independent_measure": "Assignment of each protocol ROI (AG PGp/PGa, STG, MTG, IFG 44/45, SMG) to the Yeo et al. (2011) 7-network resting-state parcellation (DMN vs. other networks)", "source_of_measure": "Yeo et al. 2011 cortical parcellation atlas (independent resting-state data); JuBrain/Julich cytoarchitectonic ROI definitions named in the protocol"},
+  {"id": "H2", "statement": "In the non-DMN core left perisylvian regions of the network (IFG areas 44/45, STG), older adults show no greater activation than younger adults, or less, across operations. Older-adult over-recruitment appears instead in regions outside this core set (right frontal, DLPFC).", "defining_feature": "Region membership in the core left-hemisphere semantic/language network vs. outside it, fixed before data collection", "independent_measure": "Overlap of each ROI with the meta-analytic semantic-network map and the age-effect pattern in Hoffman & Morcom (2018), plus Yeo 2011 non-DMN network labels", "source_of_measure": "Hoffman & Morcom 2018 ALE meta-analysis of ageing and semantic cognition; Yeo et al. 2011 atlas"}
+ ],
+ "prediction": {"follows_from": "H1", "p_supported": 0.57, "departure": "above", "link_statement": "Reduced DMN deactivation in older adults is a robust age effect that does not depend on the task. It should produce an older > younger contrast in left AG, a named node of the fact retrieval network, in the planned whole-brain and ROI analyses, and the protocol itself treats less deactivation in AG as hypothesis-consistent. That makes 'stronger activation of the fact retrieval network' more likely than the base rate, though H2 suggests the effect may not extend to the whole network."},
+ "second_prediction": {"test": "Row 1a (behavioural positive control): more self-reported fact retrieval in older than younger adults (main effect of age in ANOVA)", "p_supported": 0.75},
+ "against": {
+  "H1": "Against H1: older > younger effects that are positive activations above baseline in AG, or effects that are larger for small (retrieved) problems than for large ones (an age x problem size interaction); no age difference in AG deactivation; or age effects concentrated in non-DMN regions (IFG, STG) while AG shows none.",
+  "H2": "Against H2: reliable older > younger activation in left IFG 44/45 and STG across all four operations, at whole-brain FDR/FWE thresholds or in the ROI linear mixed-effects models."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "older adults arithmetic fact retrieval fMRI angular gyrus age differences",
+  "Sautter aging arithmetic strategy fact retrieval older adults 2026",
+  "Hinault Lemaire aging arithmetic fMRI strategy older adults brain activation",
+  "El Yagoubi aging arithmetic fMRI older adults parietal frontal compensation",
+  "\"No developmental fronto-parietal shift\" brain activation mental arithmetic lifespan registered report Artemenko",
+  "older adults reduced task-induced deactivation default mode network angular gyrus aging meta-analysis"
+ ],
+ "urls": [
+  "https://coms.events/teap26/data/abstracts/en/abstract_0080_0153_0254.html",
+  "https://researchgate.net/profile/Thomas-Hinault/publication/334276286_Age-related_differences_in_the_structural_and_effective_connectivity_of_cognitive_control_A_combined_fMRI_and_DTI_study_of_mental_arithmetic/links/5d25fbf8a6fdcc2462d32100/Age-related-differences-in-the-structural-and-effective-connectivity-of-cognitive-control-A-combined-fMRI-and-DTI-study-of-mental-arithmetic.pdf (WebFetch rejected by proxy: URL too long; not read)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6092518",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8386861",
+  "https://sciety.org/articles/activity/10.31234/osf.io/ka25s_v1"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "The protocol schedules data collection for November 2026 to June 2027, so no results of this study's pre-registered tests can exist yet. I did not open OSF or the PCI RR page; I relied on the packet extract. Everything I read was prior literature: a TEAP 2026 behavioural abstract by the same group about a different study, with no neuroimaging; a 2018 MEG ageing study; and the same lab's separate lifespan fNIRS Registered Report. None of it reports this study's fMRI tests."
+}

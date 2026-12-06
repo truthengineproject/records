@@ -9,7 +9,7 @@ ots info opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 ots verify -f dp2-prereg.md opentimestamps/dp2-prereg.md.alice.btc.calendar.ots
 ```
 
-**Some Bitcoin proofs are shipped as the calendars' pending files:** D107, D108 and D106 (submitted 2026-11-29), D91, and D94–D96 (see their rows; their block heights come from our upgrade check). `ots upgrade <file>.ots` fetches the confirmation from the calendar and completes the proof. **Two of the tests in the table below have now produced results:** AG1 (D79, in [`results/ag1/`](../results/ag1/)) and teaching run 5 (D76, in [`results/run5/`](../results/run5/)). Discovery pilot 2 (D83, D88) has screened its candidates and committed the screened list ([below](#dp2-committed-screened-list)); its draw and predictions are still to come. The three mathematics rules are not yet fully in use. The plans are published so that you can check that results were scored by the rules written in advance.
+**Some Bitcoin proofs are shipped as the calendars' pending files:** D107, D108 and D106 (submitted 2026-11-29), D91, and D94–D96 (see their rows; their block heights come from our upgrade check). `ots upgrade <file>.ots` fetches the confirmation from the calendar and completes the proof. **Three of the tests in the table below have now produced results:** AG1 (D79, in [`results/ag1/`](../results/ag1/)), teaching run 5 (D76, in [`results/run5/`](../results/run5/)) and discovery pilot 2 (D83, D88), which has sealed its predictions and **did not meet its form criterion** (5 of 12 predictions passed the Rescue Auditor; 6 were needed); its records are in [`results/dp2/`](../results/dp2/), and its forecasts will be reported as the studies resolve. The three mathematics rules are not yet fully in use. The plans are published so that you can check that results were scored by the rules written in advance.
 
 **Known labels in these sealed texts.** Sealed files can't be edited, so here are the corrections to labels inside them. Each plan's FreeTSA time is the authority for when it was fixed.
 
@@ -84,16 +84,17 @@ Each held-back folder holds the four `.ots` proofs, the FreeTSA reply (`.tsr`) a
 
 ## DP2: committed screened list
 
-DP2's screen (plan D83, §3.2) finished on 3 December 2026 (Pacific time; the list was committed at 03:12 UTC on 4 December): **33 pending Registered Reports passed**. Before the random draw, the plan requires the screened list to be committed: fingerprinted and timestamped before the block that seeds the draw is mined (§3.3). The list and the screen record (each target's "Supported if" line, quoted decision rule and protocol-extract fingerprint) are **held back until DP2's predictions are sealed**, because they point to the studies being forecast. Their fingerprints and proofs are published now, so anyone can later check that the list used for the draw is the one committed here.
+DP2's screen (plan D83, §3.2) finished on 3 December 2026 (Pacific time; the list was committed at 03:12 UTC on 4 December): **33 pending Registered Reports passed**. Before the random draw, the plan requires the screened list to be committed: fingerprinted and timestamped before the block that seeds the draw is mined (§3.3). The list and the screen record (each target's "Supported if" line, quoted decision rule and protocol-extract fingerprint) were held back until DP2's predictions were sealed (6 December 2026), because they point to the studies being forecast. **They are now published** in [`results/dp2/commit/`](../results/dp2/commit/); their fingerprints match the table below.
 
-| File (held back) | SHA-256 | FreeTSA time (UTC) | Bitcoin block (all four calendars) |
+| File | SHA-256 | FreeTSA time (UTC) | Bitcoin block (all four calendars) |
 |---|---|---|---|
 | `SCREENED_LIST.csv` (33 PCI RR record ids, ascending) | `d075cd8902858227e32c75c1b4633f1b8d9e6b38b965b868c96a02db6d2645f1` | 2026-12-04 03:12:22 | 978706 |
 | `SCREEN_RECORD.json` | `cc269ee00264751222eaba8bafa5c1ea1bb1e37a18be04b234db68cc92bca1e3` | 2026-12-04 03:12:27 | 978706 |
 
 - **Draw block:** h = 978706 + 300 = **979006**. Its hash, read from two explorers at 6 or more confirmations (both must agree), seeds the pinned draw script `dp2_draw.py` (`408f1422…`), which assigns 12 targets.
 - **Proofs:** [`held-back/dp2-commit/`](held-back/dp2-commit/): the FreeTSA request and reply, and each calendar's pending OpenTimestamps file, which `ots upgrade` completes. Block heights are from our upgrade check (merkle roots compared against explorers).
-- **Decisions:** three decisions taken during the survey and screen (D124–D126) are released with the DP2 files.
+- **Draw and result:** block 979006 was read on 6 December; the assignment, the sealed predictions and the form result are in [`results/dp2/`](../results/dp2/README.md).
+- **Decisions:** D124–D126 (survey and screen) and D138–D140 (replacement, recall review, seal 2) are in [`results/dp2/DECISIONS.md`](../results/dp2/DECISIONS.md).
 
 ## Disputes and right of reply (D127, D128, D129)
 

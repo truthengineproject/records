@@ -1,0 +1,52 @@
+{
+ "target_id": "PCIRR-1006",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "Evidence on role-(in)dependence of internal references is thin because the construct is model-internal: references are latent parameters of Luce/Steingrimsson/Narens global psychophysics, identified only through particular model restrictions, and almost no study has tested them directly. Ellermeier, Kattner & Raum (2021) found cross-modal commutativity of loudness/brightness productions mostly held (7 of 40 individual tests violated at alpha=.10; Bayes factors favouring commutativity, often weakly). But commutativity constrains references only within a direction of production; it leaves open whether a stimulus's reference changes when it serves as standard versus target. Heller (2021) argued a cross-modal production can involve up to four references, and that role-dependent references explain Stevens's regression effect. The same group's replication of Stevens & Marks (1965) cross-modal matching (mathpsych/TEAP 2024 abstracts) reported slope differences and a regression effect at the individual level, which they read as evidence FOR role-dependence in tasks with a designated standard. They proposed role-neutral paired-comparison tasks as the setting in which references should become role-independent. The conflict, then, is between (a) commutativity results that are compatible with simple, shared references and (b) regression-effect data that imply role-dependent references when roles are explicit. Further thinness comes from the inference design: tests are per subject and per modality (8 subjects), with no numeric Bayes-factor cut-off and no aggregation rule. Showing equality of continuous parameters with a Bayes factor needs high precision, and heterogeneous individuals make mixed patterns across 16 tests likely. As a result, a clean study-level 'decision for equality' is hard to reach even if some individuals are role-independent.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Internal references are role-dependent when the task explicitly assigns one stimulus as standard and the other as adjustable target (as in magnitude production). Role-independence of references (Eq. 6) is expected only in role-neutral tasks.",
+   "defining_feature": "Whether the response procedure designates a fixed standard and an adjustable target (role-labelled), as opposed to a role-neutral choice between two stimuli.",
+   "independent_measure": "Task-structure coding of the registered procedure (role-labelled production = yes/no), together with the regression effect reported in the authors' prior matching data with designated standards.",
+   "source_of_measure": "Stage 1 protocol method section (OSF 24m3g; magnitude production task with a standard and a target per the design table); Heller (2021) and the authors' TEAP 2024/MathPsych abstracts replicating Stevens & Marks (1965)."
+  },
+  {
+   "id": "H2",
+   "statement": "With trial numbers set so that production confidence intervals are narrower than 2 JNDs, per-subject Bayes factors will be sensitive to small reference shifts. So at least some subject-by-modality comparisons will favour the role-dependent model or be indecisive, and no uniform decision for equality will emerge.",
+   "defining_feature": "Planned measurement precision per subject (CI width below 2 JND: 0.7 dB lambert luminance, 1.1 dB SPL sound), fixed before data collection.",
+   "independent_measure": "Precision target and simulated trials per condition from the sampling plan.",
+   "source_of_measure": "Design table row 1, 'Sampling plan' and 'Rationale for deciding the sensitivity' columns (Stage 1 protocol, PDF p. 1)."
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.22,
+  "departure": "below",
+  "link_statement": "The scored test uses a role-labelled magnitude-production task, and the authors' own prior data from tasks with a designated standard showed the regression effect that their model attributes to role-dependent references. So the Bayes factor is more likely to favour role-dependence, or to be mixed across individuals, than to give a clean decision for equality."
+ },
+ "second_prediction": {
+  "test": "H2 (design table row 2): cross-modal commutativity of magnitude productions holds per Bayesian interval testing",
+  "p_supported": 0.55
+ },
+ "against": {
+  "H1": "Most or all subject-by-modality Bayes factors clearly favour the role-independent model (Eq. 6) in the role-labelled production task. Or role-dependence appears just as often in a role-neutral paired-comparison task.",
+  "H2": "Despite the high planned precision, per-subject Bayes factors uniformly and decisively favour equality of references across subjects and modalities, with few or no indecisive outcomes."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "Heller 2021 internal references global psychophysics role-dependent cross-modal",
+  "Ellermeier Kattner Raum cross-modal commutativity magnitude productions loudness brightness",
+  "Luce Steingrimsson Narens 2010 reference intensities magnitude production standard role regression effect"
+ ],
+ "urls": [
+  "https://www.aminer.cn/pub/60926ff1e4510cd7c81db66c/internal-references-in-cross-modal-judgments-a-global-psychophysical-perspective",
+  "https://coms.events/teap-2024-regensburg/data/abstracts/en/abstract_0020.html",
+  "https://mathpsych.org/presentation/1076",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9172702",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8460511",
+  "https://rr.peercommunityin.org/articles/rec?id=1006 (WebFetch failed, client_error; nothing retrieved)"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "I opened only prior literature: Ellermeier et al. 2021 and its correction, plus the 2024 TEAP/MathPsych abstracts on cross-modal matching, which predate this 2026 registration. The PCI RR recommendation page fetch failed. I opened no OSF files and no results for this study. One search listing showed a TEAP 2026 abstract title, but I did not open it and no outcome appeared in its title."
+}

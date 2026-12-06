@@ -1,0 +1,29 @@
+{
+ "made": "2026-12-06",
+ "by": "Architect",
+ "store": "store_v0.4 ba9e280b",
+ "rule": "a target maps to a store concept only if its scored claim tests that concept's general claim; otherwise none",
+ "mapping": {
+  "PCIRR-150": null,
+  "PCIRR-926": null,
+  "PCIRR-210": null,
+  "PCIRR-416": null,
+  "PCIRR-1006": null,
+  "PCIRR-1271": null,
+  "PCIRR-442": null,
+  "PCIRR-864": null,
+  "PCIRR-2331": null,
+  "PCIRR-1090": null,
+  "PCIRR-1035": null,
+  "PCIRR-1212": null,
+  "PCIRR-1594": null
+ },
+ "note": "All 12 drawn targets map to none: no store concept (110 labels reviewed) covers comparison framing of global inequality, stress and loss of control, habit formation time, music tempo and arousal, cross-modal magnitude production, PhD student mental health support, emotional memory and ageing, opioid treatment and time use, temporal interference stimulation sensation, traffic separation and nature in active transport, curiosity and hippocampal learning, or imagery and afterimages. Near-misses rejected: threat detection (926), temporal comparison framing (150), number-space association (1006), brain stimulation and saccades (2331).",
+ "replacement": {
+  "dropped": "PCIRR-1271",
+  "by": "PCIRR-1594 (rank 13)",
+  "when": "2026-12-06, before any Scientist session on 1271",
+  "decision": "D138",
+  "mapping_note_1594": "title and scored row reviewed against the 110 concept labels: no match"
+ }
+}

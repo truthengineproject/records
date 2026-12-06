@@ -1,0 +1,38 @@
+{
+ "target_id": "PCIRR-1090",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "Evidence on the claim (in-task affective valence ordered NS < S < SN during active transport) is thin and fragmented rather than truly conflicting. (1) Nature effects on affect are fairly robust, but mostly come from nature-vs-city contrasts, not from adding vegetation to an otherwise identical urban street; the closest analogue (Batistatou et al., 2022, VR walking with added urban vegetation) found higher valence but is a single small study. (2) Traffic-separation evidence is largely observational/survey-based: separated bike infrastructure is associated with lower perceived stress (Javaid et al. 2020 review), pedestrian separation with more pleasure (Cambra & Moura 2020), but Xing et al. (2018) found bike-lane perceptions unrelated to liking of cycling. Cross-sectional data confound infrastructure with self-selection (habitual cyclists adapt to traffic), and ratings of photos/videos differ from in-task Feeling Scale ratings during exercise. (3) In-task FS at moderate intensity sits near ceiling, compressing differences, and VR adds novelty/cybersickness noise. (4) Power analyses rest on the smallest of few, small, likely inflated prior effects (f = 0.43-0.48); a three-level ordered hypothesis requires two pairwise steps, and the S-to-SN step (adding trees to an already pleasant separated route) may be smaller than either prior estimate. (5) No study has combined separation and nature in one controlled urban scene, nor tested cycling in this way, so the joint ordering is untested. Against this, the design is strong: within-subject, counterbalanced, six FS readings per 15-min session, multisensory (sound, odour) congruent environments, and a sample targeted at non-commuting adults who should find mixed traffic aversive. The second decision criterion (manipulation check, agreement > 4/9 that environments differed) is lenient and very likely met, so the outcome turns on the LMM contrasts.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "The NS < S step in in-task affective valence is driven by perceived traffic threat, which is high in this sample because regular active commuters are excluded; for these novices, removing interaction with motor traffic raises Feeling Scale ratings reliably, and congruent multisensory nature (visual + sound + odour) adds a further, smaller increment, so both pairwise contrasts in the ordering are detectable in a within-subject design.",
+   "defining_feature": "Participants are non-users of the target active-transport mode for commuting, with low baseline affective attitude toward active transport / low experience of cycling or walking in traffic.",
+   "independent_measure": "Eligibility screen (excludes participants who already cycle (Study 1) or walk (Study 2) to commute) and the baseline questionnaire items on active transport use and affective attitudes toward active transport, collected before any VR condition.",
+   "source_of_measure": "Stage 1 protocol, Participants section (p. 11, ll. 249-252) and Baseline Testing (p. 14, ll. 327-334)."
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.60,
+  "departure": "above",
+  "link_statement": "Because the sample is selected to be traffic-naive and the contrast is within-subject with repeated in-task ratings and strong multisensory manipulations, the separation and nature steps should each produce detectable valence gains, and the manipulation-check criterion is lenient; this raises support above the Registered Report base rate, tempered by the need for both steps of the ordering and near-ceiling Feeling Scale scores at moderate intensity."
+ },
+ "second_prediction": {
+  "test": "H3 (Study 1): lower dlPFC oxygenation (delta HbO2) NS > S > SN, significant LMM",
+  "p_supported": 0.25
+ },
+ "against": {
+  "H1": "Counting against H1: S not reliably above NS in Feeling Scale (pairwise contrast non-significant or equivalent under TOST) while SN > NS holds, implying nature rather than separation drives the effect; or the NS-S difference being no larger among participants with the least active-transport experience / most negative baseline affective attitude than among others; or near-ceiling FS in all three conditions with no ordering."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "virtual reality cycling separated bike lane vs mixed traffic affect stress experiment",
+  "Batistatou 2022 virtual reality walking urban vegetation affective valence Feeling Scale"
+ ],
+ "urls": [
+  "https://mfr.osf.io/render?url=https://osf.io/download/698317a2f882c99e55a6f56c/?direct%26mode=render (Stage 1 protocol, built-in browser, text layer pp. 9-23 read; pp. 1 header only)"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "Read only the Stage 1 protocol (Fessler_etal_IPA.pdf) via the file viewer, pages 9-23 (introduction, hypotheses, methods, analysis plan, pilot feasibility descriptives and timeline). Pilot section reports only VR sickness and protocol acceptability, not hypothesis tests. Web searches returned only titles/links of unrelated prior literature; no result pages were opened. Did not open any data, results, Stage 2 or Zenodo materials."
+}

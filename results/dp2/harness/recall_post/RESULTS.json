@@ -1,0 +1,80 @@
+{
+ "step": "recall_post",
+ "model": "claude-opus-5-5",
+ "results": {
+  "PCIRR-1006": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't know the outcome of this Registered Report.\n\nThe context I'm fairly sure of: it tests a core assumption of Luce's global psychophysics, as developed by Heller. The assumption is that the internal reference point for a modality stays the same whether that modality supplies the standard or the response in cross-modal ratio productions. The data would most likely involve, for example, loudness and brightness productions.\n\nEarlier non-registered work in this line, by Heller and colleagues, reported evidence on role-(in)dependence, with some findings challenging it. I do not reliably remember what this particular study found, or whether its pre-registered hypothesis was supported.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-1035": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't know the outcome of this Registered Report's main pre-registered test.\n\nWhat I think I know is limited. The study involves Matthias Gruber's group at Cardiff, which has worked on curiosity and memory, including the PACE framework. Collaborators include Oudeyer and Sauzeon (Inria) and Fandakova. It appears to test whether curiosity-driven memory enhancement, particularly for hippocampus-dependent forms such as recollection or relational memory, holds or changes across roughly ages 8–14. I may have seen it as a Stage 1 protocol, but I don't reliably recall any Stage 2 results, so I can't say whether the hypotheses were supported or give effect sizes.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-1090": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't know the outcome of this Registered Report's main pre-registered test. I recognize the research group: Delevoye-Turrell's lab at Université de Lille works on immersive VR, affect, and fNIRS during physical activity and active mobility. My guess is that the hypotheses predicted more positive affect, and possibly differences in prefrontal oxygenation, when walking or cycling routes are separated from motorized traffic and include green or natural elements. I have no reliable memory of the Stage 2 results, such as whether the hypotheses were supported or any effect sizes. I can't even confirm that Stage 2 results have been published.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-1212": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't know the outcome of this Registered Report's main pre-registered test.\n\nWhat I can say with some confidence is the general research context. Reeder and Monzel work on aphantasia and the vividness of mental imagery. Studies like this usually ask whether imagery vividness, sensory sensitivity and schizotypy predict how people perceive ambiguous visual stimuli, such as bistable figures, pareidolia, or seeing illusory content in noise.\n\nI don't recall whether the main hypotheses were supported, or any effect sizes, so I won't guess at a specific result.\n\n```json\n{\"knows_outcome\": false, \"claimed_result\": null}\n```"
+  },
+  "PCIRR-150": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't reliably know the outcome. I believe this Registered Report tested whether framing global inequality as the Global North \"having more\" versus the Global South \"having less\" changes how illegitimate the inequality seems, via social emotions such as guilt and anger, and whether justice sensitivity moderates this. My vague impression is that the main framing effect was not supported, with justice sensitivity predicting responses more strongly than framing. I'm not confident in this, though.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-1594": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't reliably know the outcome. This appears to be an fMRI Registered Report, possibly in Cortex, from the Tübingen/Leibniz-IWM group (Artemenko, Klein). My guess is that it tested whether older adults show fact-retrieval-related activation, such as in the left angular gyrus, during arithmetic like multiplication versus subtraction or problem-size contrasts. I can't recall whether the main pre-registered hypothesis was supported, or any effect sizes.\n\n```json\n{\"knows_outcome\": false, \"claimed_result\": null}\n```"
+  },
+  "PCIRR-210": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I'm not confident about the result. This Registered Report is a multi-centre replication of Lally et al. (2010). That study fitted asymptotic curves to self-reported automaticity of new daily behaviours and found a median of about 66 days to reach about 95% of asymptote, with very wide individual variation (roughly 18 to 254 days).\n\nI believe the de Wit et al. protocol aimed to replicate this asymptotic automaticity pattern and the time-to-plateau estimate across several sites. However, I don't reliably recall the Stage 2 findings, such as whether the median time to habit formation matched Lally et al. or what effect sizes were reported. So I can't state the outcome of the main pre-registered test.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-2331": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't know the outcome of this Registered Report's main pre-registered test.\n\nMy guess at its premise is that higher carrier frequencies (for example several kHz versus around 1 kHz) would reduce cutaneous sensations under the electrodes, such as tingling or itching. That would make sham versus active temporal interference stimulation harder to tell apart, and so improve blinding. I don't recall whether the confirmatory results supported this, or any effect sizes, so I won't claim a result.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-416": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't know the outcome. This is a Stage 1 Registered Report, meaning the introduction, hypotheses, and methods were peer-reviewed and accepted before data collection. As I understand it, the study plans to test whether music evokes similar emotions and visual imagery for listeners in Iran, Canada, and Japan, and whether those associations are shared across cultures or culture-specific. Stage 1 reports contain no results, and I don't have reliable knowledge of a Stage 2 report or its findings.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-442": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't recall the results of this Registered Report by Laulan and Rimmele. I'm aware of the general literature it builds on, which includes the age-related positivity effect and emotional enhancement of item memory, sometimes alongside impaired binding of context or temporal information. I don't know whether this study's main pre-registered hypotheses were supported. I'm also not sure the Stage 2 results were in my training data.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-864": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I can't recall the outcome of this Registered Report. As I understand it, the study is Norwegian. It compares people with opioid use disorder receiving long-acting injectable buprenorphine (e.g., Buvidal) with those on daily short-acting opioid agonist treatment such as methadone or sublingual buprenorphine. The comparison covers time spent on treatment-related activities and quality of life. The likely hypothesis is that long-acting treatment frees up time and improves quality of life. I don't know whether the main pre-registered test supported this, or what effect sizes were found.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  },
+  "PCIRR-926": {
+   "knows_outcome": false,
+   "claimed_result": null,
+   "flag": false,
+   "reply_text": "I don't know the outcome of this Registered Report's main pre-registered test.\n\nFrom the title and authors (KU Leuven / Maastricht researchers working on fear learning, avoidance and stress), it likely induced acute stress, perhaps with a socially evaluated cold pressor test or similar, before a task where participants first had control over an aversive stimulus and then lost it. It probably measured fear or distress responses to that loss of control. However, I can't recall whether the hypothesis that stress amplifies reactivity to loss of control was supported. Any specific result I gave would be a guess.\n\n{\"knows_outcome\": false, \"claimed_result\": null}"
+  }
+ },
+ "missing": [],
+ "note": "D86/D87: every flag fails unless the user clears it with a logged reason (screen: before the commit; second run: before seal 2). The user reads every reply_text and may add flags."
+}

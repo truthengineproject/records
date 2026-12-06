@@ -1,0 +1,53 @@
+{
+ "target_id": "PCIRR-2331",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "The evidence is thin rather than conflicting, and it is indirect for the tested range and site. (1) The frequency dependence of cutaneous perception for kHz sinusoids is long-established in general electrophysiology: thresholds rise with frequency. But most quantitative human data come from limb sites (forearm, median nerve), not the forehead/temporal scalp used here, and from ranges that only partly overlap 2-8 kHz. (2) TI-specific human data are few and small. A forearm TI study (n=10) found monotonically lower intensity ratings from 5 to 50 kHz at high current. A scalp threshold study (n=37) found perception and pain thresholds rising from 0.5 to 2 kHz, with many participants hitting a 4 mA ceiling at 2 kHz. A median-nerve TI study (n=19) reported that comfort improved up to about 0.5 kHz and then plateaued, which hints that gains above 1-2 kHz may be small at some sites. (3) Most TI brain studies use one carrier (often 2 kHz), so no within-subject contrast across 2-8 kHz on the scalp at fixed 2-3 mA zero-to-peak exists. (4) The measurement is also uncertain. A retrospective 0-100 rating after a block that includes a 15 s ramp-up and ramp-down, together with possible floor clustering at 2 mA and higher carriers, could compress differences. Habituation across 16 blocks in one session adds noise, although Latin-square ordering limits the bias. (5) The project's evidence store holds no concept-level evidence. So the direction is well supported by biophysics and adjacent data. What is uncertain is the size of the effect between 2 and 8 kHz on the scalp at these low currents, and whether floor effects absorb it.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Within the range tested, the cutaneous effect of carrier frequency is set by the fixed current density at the electrode-skin interface relative to the frequency-dependent perception threshold. Because 2 kHz at 2-3 mA zero-to-peak sits near or above the median scalp perception threshold, while 6-8 kHz sits well below it, mean active-block ratings will fall monotonically from 2 to 8 kHz. Most of the drop will lie between 2 and 4 kHz, and the effect will be larger at 3 mA than at 2 mA.",
+   "defining_feature": "The ratio of the delivered zero-to-peak current per channel to the frequency-specific perception threshold for each carrier. This ratio is fixed by the design (2/3 mA; 2/4/6/8 kHz; montage and electrode preparation) and by published frequency-threshold curves, not by this study's ratings.",
+   "independent_measure": "Delivered current amplitude and carrier frequency per block (device settings, with impedance below 7 kOhm verified by the device), combined with published perception thresholds as a function of kHz frequency from independent samples.",
+   "source_of_measure": "Protocol sections 2.2.1 and 2.3 (device parameters and electrode setup); external literature on kHz/TI perception thresholds (e.g., Thiele et al., J Cogn Enhanc 2024, scalp thresholds at 0.5-2 kHz; forearm TI comfort study, Front Hum Neurosci 2024, 5-50 kHz)."
+  },
+  {
+   "id": "H2",
+   "statement": "Boundary condition: the carrier-frequency effect on ratings shrinks when the ratio of current to threshold puts most participants at the floor, i.e. at 2 mA with 6-8 kHz. In those cells the proportion of zero ratings will be high and the pairwise differences between adjacent higher carriers (6 vs 8 kHz) will be small or non-significant, while 2 vs 8 kHz remains clearly different.",
+   "defining_feature": "The proportion of participants reporting no sensation (rating 0, or 'no sensation' on the spatial-distribution item) per cell. This is a scale-boundary property that the protocol's quality-control step reports, separate from the confirmatory mean contrast.",
+   "independent_measure": "Floor frequency per condition from the descriptive 0-3 sensation items and the spatial-distribution 'no sensation' option, which are separate questionnaire items from the 0-100 intensity rating.",
+   "source_of_measure": "Protocol sections 2.4.3 and 2.6 (descriptive sensory measures; floor/ceiling quality control)."
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.82,
+  "departure": "above",
+  "link_statement": "The test contrasts a factor that moves the delivered current from near or above the perception threshold at 2 kHz to well below it at 8 kHz, within subjects, in a sample powered for a small-to-moderate effect. A monotone, ordered decrease is therefore expected to give a significant main effect with correctly signed post-hoc differences, which is more likely than the generic first-hypothesis base rate. The residual risks are floor compression and a plateau of frequency gains on the scalp."
+ },
+ "second_prediction": {
+  "test": "H1 current-intensity confirmatory test: significant main effect of current intensity with higher ratings at 3 mA than 2 mA.",
+  "p_supported": 0.9
+ },
+ "against": {
+  "H1": "A non-significant carrier-frequency main effect, a flat or non-monotone profile (e.g., 6 or 8 kHz rated higher than 2 kHz), or post-hoc differences limited to cells that do not order with frequency. Also a 3 mA effect of carrier frequency that is no larger than at 2 mA, which would undercut the current-to-threshold account.",
+  "H2": "Low floor frequencies (few zero ratings) in the 2 mA, 6-8 kHz cells, or a significant 6 vs 8 kHz difference of similar size to 2 vs 4 kHz, which would show no compression at the high-frequency, low-current end."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "WebSearch: temporal interference stimulation carrier frequency skin sensation perception threshold kHz",
+  "WebSearch: kilohertz frequency transcutaneous current perception threshold increases with frequency sensory nerve",
+  "WebSearch: temporal interference 2 kHz vs 4 kHz carrier sensation ratings blinding sham human study"
+ ],
+ "urls": [
+  "WebFetch: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10166820/ (redirect, not fetched)",
+  "WebFetch: https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2024.1484593/pdf",
+  "WebFetch: https://pmc.ncbi.nlm.nih.gov/articles/PMC10166820/",
+  "WebFetch: https://link.springer.com/article/10.1007/s41465-024-00304-2",
+  "WebFetch: https://iopscience.iop.org/article/10.1088/1741-2552/adc33b",
+  "WebFetch: https://link.springer.com/article/10.1007/s41465-024-00304-2 (second query on thresholds)",
+  "Browser: https://mfr.osf.io/render?url=https://osf.io/download/6b0021741f253650f0e0bea4/?direct%26mode=render (Stage 1 protocol PDF, pages 8-15 read via the PDF.js text layer)"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "I read only the Stage 1 protocol PDF (pages 8-15: methods and analysis plan) in the OSF file viewer, plus published literature by other authors. I opened no data, Stage 2, results, or news about this study, and no search result referred to its findings."
+}

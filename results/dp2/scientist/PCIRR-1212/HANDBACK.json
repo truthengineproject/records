@@ -1,0 +1,51 @@
+{
+ "target_id": "PCIRR-1212",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "The evidence is thin rather than conflicting, and it bears on the graded measure, not the binary one that is scored. The only direct prior test, Krempel & Monzel (2024, Consciousness and Cognition; online, 75 aphantasics vs 151 controls, same paradigm of 15/30 s fixation and 1-7 ratings), found that aphantasics do perceive afterimages but rate them clearly fainter (means 3.53 vs 4.71, large effect), with intensity correlating with VVIQ (r about .4). Kronemer et al. (2024), as cited in the protocol, report afterimage contrast and sharpness rising with imagery vividness. No published study reports the proportion of each imagery group that sees no afterimage at all. None includes hyperphantasics. None separates a true perceptual floor from a response-criterion effect, where aphantasics are reluctant to call a faint percept 'something'. The scored test asks a different question from that literature. Susceptibility is coded 1 if a participant's MEAN intensity rating is above 1, which in effect means 'rated more than 1 on at least one trial' (protocol p.22). That threshold is liberal and pushes presence toward ceiling in every group. The intensity literature therefore says little directly about it, except that a lower-shifted aphantasic distribution leaves a fatter tail of all-1 responders. Whether that tail is big enough to produce a group difference, or small enough for a Bayesian contingency test to favour the null, is the open question. The targeted N (about 600 per task, minimum 35 per group) gives the null room to gain strong support if presence is near ceiling everywhere. A modest excess of aphantasic 'never saw one' responders (for example a few percent vs about 1%) would instead leave the result inconclusive or favour H1 (a group difference). Other uncertainties: online display variability, inattentive responders who answer 1 throughout, and an unusual exclusion rule based on the inverted-image control trials.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Imagery modulates the graded intensity of afterimages but not whether one is seen at all. Afterimages arise from retinal and early-cortical adaptation, so under the protocol's liberal presence coding (mean rating > 1) the share of 'no afterimage' responders will be near zero and similar across aphantasics, typical imagers and hyperphantasics, even while intensity differs.",
+   "defining_feature": "Presence is scored with a liberal threshold (any rating above 1 across the six trials) on a phenomenon with a low-level adaptation mechanism that is validated by the observation-time manipulation. Presence is therefore a near-ceiling binary that is insensitive to the graded intensity shift.",
+   "independent_measure": "(a) The coding threshold and trial structure fixed in the protocol (mean of 1-7 ratings, more than 1 coded as present; 6 trials at 15/30 s). (b) The prior estimate that aphantasics see afterimages but less intensely, from Krempel & Monzel (2024). Neither depends on this study's outcome.",
+   "source_of_measure": "Stage 1 protocol (osf.io/d87bu, file 7cmf6), Task 1a method and analysis plan, viewer pp.19-22; Krempel & Monzel (2024), Consciousness and Cognition 120:103679."
+  },
+  {
+   "id": "H2",
+   "statement": "Boundary condition: any presence deficit is confined to extreme aphantasia (PSI-Q visual score at or near the scale minimum). A floor-level 'no afterimage' response there reflects a strict report criterion as well as weaker percepts, so it should co-occur with low ratings on the inverted-image control trials.",
+   "defining_feature": "Extremity of self-reported imagery absence, and response criterion indexed by ratings of a physically present (inverted) stimulus, which is a measure taken separately from afterimage ratings.",
+   "independent_measure": "PSI-Q visual imagery score (participant's own questionnaire) and mean intensity rating on the two inverted-image control trials.",
+   "source_of_measure": "This study's own pre-registered measures (PSI-Q grouping; control trials described in protocol pp.19-21)."
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.57,
+  "departure": "above",
+  "link_statement": "The scored test codes presence with a very liberal threshold on a low-level phenomenon that aphantasics are already known to perceive, so all groups should sit near ceiling. With a large online sample, a Bayesian contingency test then tends to accumulate evidence for the null of equal proportions. The main risk is a modest excess of aphantasics who rate every trial 1, which would make the result inconclusive or favour a group difference."
+ },
+ "second_prediction": {
+  "test": "Task 1a afterimage intensity multiple regression: PSI-Q imagery vividness positively predicts mean afterimage intensity rating (BF10 > 3).",
+  "p_supported": 0.85
+ },
+ "against": {
+  "H1": "A clearly elevated rate of all-1 ('no afterimage') responders among aphantasics relative to typical imagers and hyperphantasics, for example a Bayes factor favouring association (BF10 > 3) or a significant 2x2 post-hoc difference, while the observation-time effect confirms the paradigm worked. Also against H1: no intensity difference between groups, which would remove the dissociation between presence and intensity that H1 relies on.",
+  "H2": "Absence of afterimages spread evenly across the aphantasic PSI-Q range rather than concentrated at the minimum, or 'no afterimage' responders whose inverted-image control ratings are as high as other participants' (no criterion signature)."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "aphantasia afterimages intensity study",
+  "aphantasia visual illusions susceptibility Königsmark",
+  "aphantasia afterimage proportion who report no afterimage hyperphantasia"
+ ],
+ "urls": [
+  "https://aphantasia.com/research/10.1016/j.concog.2024.103679",
+  "https://philarchive.org/archive/KREAAI-3",
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1454107/full",
+  "https://api.osf.io/v2/files/6a2bf3f4e8c36026af18bc8f/",
+  "https://mfr.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2F7cmf6%2F%3Fdirect%26mode%3Drender (Stage 1 protocol, text layer of viewer pp.20-23 read via PDF.js)"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "I read only the Stage 1 protocol file (Task 1a method, hypothesis, analysis plan and the start of Task 1b) and published prior literature, Krempel & Monzel 2024 plus an unrelated imagery-prevalence paper. Search results showed nothing about this study's data, Stage 2 or findings, and I opened no data, results or Stage 2 files."
+}

@@ -1,0 +1,43 @@
+{
+ "target_id": "PCIRR-210",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "The 66-day figure comes from one small study (Lally et al., 2009/2010): about 96 volunteers each picked their own eating, drinking or exercise behaviour and rated automaticity daily for 84 days. Only 39 of them gave curves that met the fit criteria. The 66 days is a median of model-derived quantities: the day each person's fitted curve y = a - b*e^(-cx) reaches 95% of its asymptote. Three things make the evidence thin or conflicting. (1) The distribution is very wide and right-skewed: the individual range ran from about 18 to 254 days, with many estimates extrapolated beyond the 84-day observation window. A median from a few dozen such values has a wide sampling interval, so 66 is not a precise anchor. (2) The estimate depends on the analysis. The time to 95% of the asymptote depends on c, and c is poorly identified when curves are noisy or still rising at the end of the window. Exclusions (no fit, b = 0, asymptote outside 21-49, R2 < 0.7) drop most participants, and the result depends on who survives them. (3) Heterogeneity: behaviour type (exercise takes longer than eating or drinking), context stability and population all moderate the speed of habit formation. A 2024 systematic review (Singh et al., Healthcare) found only 4 studies that reported time to habit formation, with medians of 59-66 days, means of 106-154 days, and individual values from 4 to 335 days. The medians roughly agree, but they come from few, similar studies, and the mean-median gap shows how skewed the data are. So 'the' number is a summary of a wide individual distribution, not a constant, and a replication's success under an interval rule depends as much on how precise each site's estimate is as on where its median falls. The decision rule is also worded ambiguously: CI 'containing values between 56-76' (overlap) versus CI that must 'fall within 56-76' (containment).",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "At each site, whether the 95% CI for the median time to 95% of the asymptote meets the 56-76 window depends mainly on how precise that site's estimate is, and precision depends on the number of participants retained after the five original exclusion criteria. Sites with fewer retained participants have wider CIs that overlap 56-76 even when their point median is off 66. Sites with many retained participants have narrow CIs that can miss the window.",
+   "defining_feature": "Per-site retained analytic N after the pre-registered exclusions (data beyond day 60, convergence, b != 0, asymptote 21-49, R2 >= 0.7). This is a count of usable curves, fixed before and independently of the median estimate.",
+   "independent_measure": "Number of participants per site included in the median analysis (participant-flow counts), plus the retention rate relative to recruited N",
+   "source_of_measure": "Each site's participant-flow / exclusion table, as specified in the Stage 1 analysis plan (Table A1, Analysis Plan column) and reported in the Stage 2 participant flow"
+  },
+  {
+   "id": "H2",
+   "statement": "Site medians are longer than 66 days where a larger share of participants chose exercise or other effortful behaviours, and shorter where most chose simple eating or drinking behaviours. Behaviour type is a boundary condition on the 66-day claim.",
+   "defining_feature": "Proportion of retained participants at each site whose self-chosen target behaviour is exercise or physical activity, rather than eating or drinking.",
+   "independent_measure": "Behaviour category coded from the target behaviour each participant chose at baseline",
+   "source_of_measure": "Participants' baseline behaviour-choice records in the protocol's intake procedure (as in Lally et al.'s eating / drinking / activity categories), coded before the curves are fitted"
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.50,
+  "departure": "above",
+  "link_statement": "Each site keeps only a modest number of usable curves from a very skewed distribution, so H1 implies each site's CI for the median will be wide, often wider than the 20-day window. Under the 'Supported if' wording (CI containing values between 56 and 76, i.e. overlap), that makes it easier for at least three sites to meet the window than the base rate implies. The upward move is tempered by the rule's alternative 'fall within' wording, under which wide CIs would count as failures."
+ },
+ "second_prediction": null,
+ "against": {
+  "H1": "H1 is weakened if retained N is similar across sites but CI overlap with 56-76 still differs between them, or if sites with large retained N and narrow CIs meet the window as often as sites with small N. It is also weakened if site CIs are narrow (well under 20 days wide) despite small retained N.",
+  "H2": "H2 is weakened if site or participant medians show no relation, or the reverse relation, to the share of exercise behaviours, e.g. exercise-heavy sites with medians at or below 66 days, or no difference in time to 95% of the asymptote between exercise and eating or drinking behaviours."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "Lally 2010 habit formation 66 days median range automaticity curve",
+  "systematic review time to habit formation health behaviours Singh 2024"
+ ],
+ "urls": [
+  "https://pubmed.ncbi.nlm.nih.gov/39685110/"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "I read only the packet's Stage 1 extract, two search-result title lists and the PubMed abstract of the Singh et al. (2024) review, and asked the fetch to leave out anything about the de Wit replication. I did not open OSF, the PCI RR page, or any Stage 2 or results material, and saw no result of this study's tests."
+}

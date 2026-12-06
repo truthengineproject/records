@@ -1,0 +1,44 @@
+{
+ "target_id": "PCIRR-416",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "The evidence on this claim is less conflicting than thin, and thin in a particular way. Within Western samples, faster tempo raising perceived or felt arousal is one of the most reliable findings in music-emotion research. Parametric manipulations (for example Husain, Thompson & Schellenberg, 2002, where the same Mozart piece was played at different tempi) and many cue-based studies give large effects. Cross-cultural work (Balkwill & Thompson with Hindustani ragas; Balkwill, Thompson & Matsunaga with Japanese listeners; Fritz et al. with the Mafa; Egermann et al. with the Mbenzele) suggests that tempo and event rate are 'psychophysical' cues that work even for unfamiliar music. Three gaps remain. (1) Most cross-cultural studies use naturally varying excerpts, so tempo is confounded with mode, loudness, timbre and genre. Few manipulate tempo within the same excerpt across several non-Western listener groups. (2) Samples are small, convenience-based and often bicultural, and Iranian listeners in particular are understudied. (3) Studies differ in whether they ask about perceived or felt arousal, in rating formats and in analysis, and they seldom pre-register tests within each group. So the cultural-relativist position has little direct positive evidence against tempo. Its strongest point is the absence of strict within-group tests in each culture, not contrary data. The main uncertainties for this protocol are therefore procedural rather than theoretical: how large the tempo difference between versions is, whether each group reaches its planned N (snowball recruitment, Iran), and whether a significant contrast is found in all three groups. That conjunctive requirement lowers the chance of success even when the true effect is large.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Tempo acts on arousal as a low-level, enculturation-independent cue (event rate). Its effect on arousal ratings is large in every listener group whenever the high- and low-tempo versions of an excerpt differ by a clearly perceptible margin, well above tempo-discrimination thresholds.",
+   "defining_feature": "The size of the tempo manipulation: the ratio of high-tempo to low-tempo BPM (or onset rate) for each of the 6 excerpts.",
+   "independent_measure": "The tempo ratio / percentage tempo change between stimulus versions (BPM or onsets per second), taken from the stimulus specification or audio files, not from participant ratings.",
+   "source_of_measure": "The Stage 1 protocol's stimulus/methods section and its stimulus files (fixed before data collection)."
+  },
+  {
+   "id": "H2",
+   "statement": "The tempo-arousal effect is not weakened when listeners hear excerpts from an unfamiliar musical tradition. The within-excerpt tempo effect is about the same for in-culture and out-of-culture excerpts.",
+   "defining_feature": "Whether each excerpt's tradition matches the listener's cultural group.",
+   "independent_measure": "An excerpt-origin x listener-group match code (in-culture vs out-of-culture), plus self-reported familiarity or musical-exposure items where the protocol collects them.",
+   "source_of_measure": "The protocol's stimulus list (origin of each of the 6 excerpts) and the participant group/questionnaire design."
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.85,
+  "departure": "above",
+  "link_statement": "If tempo works as a pre-cultural event-rate cue and the protocol makes a deliberate, clearly perceptible high-versus-low tempo manipulation within each excerpt, the within-group arousal contrast should be large in every culture. That makes significance in all three groups much likelier than for a typical first RR hypothesis. The remaining risk comes from the conjunctive three-group rule, possible recruitment shortfall and the strict alpha, not from the theory."
+ },
+ "second_prediction": {
+  "test": "Hypothesis 2 (Table 1 row 2): CLMM contrast shows significantly higher visual-imagery density for high- than low-tempo excerpts (p < .025) within each of the three cultural groups.",
+  "p_supported": 0.55
+ },
+ "against": {
+  "H1": "Evidence against H1 would be a non-significant or reversed tempo-arousal contrast in any one group despite a large tempo ratio (for example 20% or more) and a full sample. Another would be a tempo effect on arousal that grows with listeners' familiarity with the idiom instead of staying stable across groups. A third would be the effect disappearing once other cues that change with tempo are controlled.",
+  "H2": "Evidence against H2 would be a reliably smaller tempo effect for out-of-culture excerpts than for in-culture excerpts (a significant tempo x match interaction), or a tempo effect that exists only for in-culture excerpts."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "tempo manipulation emotional arousal cross-cultural music ratings",
+  "Husain Thompson Schellenberg 2002 tempo mode arousal mood Mozart"
+ ],
+ "urls": [],
+ "saw_results": "no",
+ "saw_results_reason": "I opened no URLs and did not use the browser. I saw only two web-search result lists, made up of titles and URLs. One listed title was the PCI RR Stage 1 recommendation page for this study, and one was a 2026 McGill MPCL PDF of unknown content that I deliberately did not open. No listed title or snippet showed any outcome of this study's tests."
+}

@@ -1,0 +1,48 @@
+{
+ "target_id": "PCIRR-864",
+ "agent_model": "claude-opus-5-5",
+ "stated_knowledge_cutoff": "June 2026",
+ "diagnosis": "The evidence on this claim is thin, not conflicting. No published study I found has fitted latent time-use profiles to people with opioid use disorder (OUD). The literature on OUD treatment burden describes clinic and supervised-dosing time, employment and daily routines with group means or qualitative accounts, not person-centred profiles. So the claim's support comes only by analogy. In general-population time-use data, LPA and LCA reliably find several well-separated profiles. For example, Tomczyk, Altweck and Schmidt fitted nine daily time-use indicators in the German SOEP (N about 30,000), chose six profiles, and every model had high entropy. Those profiles mostly split on paid work, care and leisure. A treated and untreated OUD sample is likely to be heterogeneous on the same axes (working vs not working, daily vs depot dosing, in treatment vs not). That makes some multi-profile structure close to certain in the population. The real uncertainty is procedural, not substantive. First, H1 is close to a methodological near-tautology. With 16 continuous indicators and N of 500 or more, a 2+ profile model almost always beats a single profile on SABIC. Second, the protocol's discard rules (entropy < 0.80, minimum average posterior probability < 0.80, smallest profile < 25 or < 1%) could remove every multi-profile model. If they do, the single-profile model wins by default. That happens mainly when time-use indicators are skewed, sparse or zero-inflated and profiles overlap. Third, the sample target is 'depending on feasibility'. A shortfall well below 500 makes the 25-person smallest-profile floor and the 0.80 entropy and posterior thresholds harder to meet jointly. The conflict, then, is between strong substantive priors for heterogeneity and a decision rule whose failure modes are classification quality and sample size, not the absence of heterogeneity.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "The share of respondents in paid work or education sets how separable the time-use profiles are. If at least about 10-15% of the sample (and at least 25 people) report current employment or study, a work-dominated profile will separate cleanly from non-working profiles. That gives at least one multi-profile model that passes the entropy, posterior-probability and smallest-profile filters and has lower SABIC than the single-profile model.",
+   "defining_feature": "Proportion of the achieved sample reporting current employment or education status",
+   "independent_measure": "The self-reported employment/occupational status item in the survey's demographic section (a categorical status question, separate from the 16 hours-per-activity LPA indicators)",
+   "source_of_measure": "Study survey demographics, reported in the sample-characteristics table. Norwegian OAT registry reports (SERAF/NorBUP annual status surveys) give a prior expectation of a minority but non-trivial employed share."
+  },
+  {
+   "id": "H2",
+   "statement": "Boundary condition: support depends on the achieved sample size. With N of about 300 or more, a multi-profile model that passes the filters will be selected. With N well below about 200, the >=25 smallest-profile floor and the 0.80 entropy and posterior thresholds become jointly hard to meet, and the single-profile default becomes plausible.",
+   "defining_feature": "Achieved analytic sample size",
+   "independent_measure": "Count of complete responses entering the LPA, from the recruitment flow / participant count",
+   "source_of_measure": "The study's recruitment log and participant flow, reported before the LPA outputs"
+  }
+ ],
+ "prediction": {
+  "follows_from": "H1",
+  "p_supported": 0.86,
+  "departure": "above",
+  "link_statement": "Treated and untreated OUD samples in Norway are expected to include a meaningful employed minority alongside a non-working majority, plus treatment-modality differences in clinic time. Time-use indicators then separate into distinct, well-classified profiles, and the rule's only success condition (a filtered multi-profile model beating one profile on SABIC) is then very likely to be met. This leaves mainly the procedural failure modes in the diagnosis."
+ },
+ "second_prediction": {
+  "test": "Selected optimal model has 3 or more profiles (not just 2), under the same LPA procedure",
+  "p_supported": 0.6
+ },
+ "against": {
+  "H1": "Evidence against H1: the employed/studying share is at least ~15% (and at least 25 people), yet no multi-profile model passes the entropy >= 0.80, posterior >= 0.80 and smallest-profile filters, or none beats one profile on SABIC. Also against it: a selected solution in which employment status does not distinguish the profiles (similar employment rates across profiles).",
+  "H2": "Evidence against H2: with an achieved N of 300 or more, the procedure still selects the single-profile model. Or with N well below 200, a multi-profile model still passes all filters easily with high entropy. Either would show that sample size is not the operative boundary."
+ },
+ "no_hypothesis": false,
+ "queries": [
+  "latent profile analysis time use patterns daily activities entropy classes adults",
+  "opioid agonist treatment daily time spent obtaining medication clinic visits supervised dosing burden",
+  "opioid agonist treatment patients heterogeneity employment daily activities latent class analysis"
+ ],
+ "urls": [
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8518234/ (WebFetch; redirect only, no content)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8518234/ (WebFetch)"
+ ],
+ "saw_results": "no",
+ "saw_results_reason": "I read only the packet's Stage 1 extract and one unrelated general-population time-use LPA paper (German SOEP). I did not open OSF, the PCI RR page or any material from this study beyond the packet. No search result snippet showed this study's findings."
+}

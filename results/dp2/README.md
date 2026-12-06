@@ -69,4 +69,4 @@ The draw re-run needs block 979006's hash (in `draw/EXPLORER_READINGS.md`) and a
 - One model (Claude Opus 5.5, by Anthropic) for every role, including the auditor and the leak checker.
 - Each Rescue Auditor verdict is a single sample; nothing was re-run.
 - Scientist logs are self-reported; the leak checker could not see anything a session did not log.
-- The Scientist sessions were short: by the project's run logs (not released), each took under two minutes. 7 of the 12 did not open their study's full protocol and worked from the extract they were given plus published literature; 2 (PCIRR-416, PCIRR-926) opened no web page at all (see each hand-back's `urls`). The plan set no minimum effort.
+- The Scientist sessions were short: by the project's run logs (not released), each took under two minutes. 7 of the 12 did not open their study's full protocol and worked from the extract they were given; 5 of those also read published literature, and the other 2 (PCIRR-416, PCIRR-926) opened no web page at all (see each hand-back's `urls`). The plan set no minimum effort.

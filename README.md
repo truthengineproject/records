@@ -4,6 +4,10 @@ This repository is the public record of **The Truth Engine: Calibrated, Contesta
 
 Project blog: https://truthengineproject.substack.com
 
+## Disputes and replies
+
+If you are an author, thesis supervisor or the publishing journal of work the Truth Engine rates (or the parent or guardian of an author under 18), or anyone else who thinks a rating, coding or description is wrong, write to **disputes@truthengineproject.com**. Name the claim (or paste its link), say what you think is wrong, and include any evidence or argument. We acknowledge every message within 7 days with a reference number. Authors, supervisors and journals may also put a reply of up to 1,000 words on the record beside the claim. We keep your message privately and publish it only as your reply or with your consent. An AI assistant may help us handle it, but it never reaches the AI agents that rate claims. We never ask for payment, an apology, agreement, or a promise not to speak publicly. *(Our process is not fully running yet. Until it is, we acknowledge every message with a reference number, sort it into a route, and check the identity of authors, supervisors and journals. Rechecks of a coding, the entry of new evidence, outcomes, and the display of replies beside the claim wait until the remaining parts are built. They will then be started in the order messages arrived. Any time limit in our process that we miss meanwhile is logged and published. We will say here when the process is fully running.)* Our process: https://github.com/truthengineproject/records/blob/main/plans/d127-disputes-policy/disputes-right-of-reply-D127.md
+
 ## What this repository is for
 
 The project makes three promises:

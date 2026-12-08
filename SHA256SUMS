@@ -12,7 +12,7 @@ e74d098676131b90400520f031756b796207b837b39e8187159e2d6a53992b9d  examples/pp1-c
 4a7d108320077930fb30cd074cff17189614b9a91564b37083c9660b01728adc  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.alice.btc.calendar.ots
 35019c7b4f077613b5d8dbd8802ed5accec2da3dc73352794035f5f2f4ec2a4a  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.b.pool.ots
 39d6a88e897d68682fcb0f244c550a87a44932128493146f24751e6338c8812b  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.bob.btc.calendar.ots
-6a729ec793756123e6623067cfc626cf43d87db2809b62a1409e21f34ab2a79e  plans/README.md
+53883977b7488bec0c57faab5e33f4bcaa81f951b0323df1d7f697ad34bb4a1f  plans/README.md
 d4d58db980d107ce91305e6dd7d203e8e72413277381f5c39ca6c09d8f9e4c4f  plans/d106-funding-classification/D106-funding-classification.md
 b35f174684ba72fbeebb9318594f8a0d198a5841799f322b83054eef75eca0d6  plans/d106-funding-classification/freetsa/D106-funding-classification.md.tsq
 95f764813d5165e46fcd943253fb9f5158672d825efeac8fc49bba132a67cb05  plans/d106-funding-classification/freetsa/D106-funding-classification.md.tsr
@@ -42,9 +42,10 @@ c16158f5a93012e86c4806f3104067173220a1a59ccc187d0215ce1c76a99e7f  plans/d127-dis
 302a500e0898d17d5abff0bef06e0540e8fcc442eab9a9e19475c35d5aee3d40  plans/d158-sa2-store-v05/SA-2.md
 d83820b9b6b7fb01e7ae7b419a60f45890baa01c1bda708853684e18f7b1f652  plans/d158-sa2-store-v05/SA2.sha256
 434b100fb8e01bb121212852f306ecee0bc658af4d58b1dad86f6ec11aabaf96  plans/d158-sa2-store-v05/build_store_v05.py
+c97aaa0536b31627fd130d0b9ff9a64d845730cfce9645bd53671d54eecf8200  plans/d158-sa2-store-v05/claim_version.py
 8849ff08605b712866791f9667dbce3a816a582d54432c2eaeeb9e8b9ae7736a  plans/d159-cr1-contest-ruling-display/CR-1-D159.md
 e86759a5c313b52976950806271758ff760bf6db8ad25d50a21fd161d4ae995e  plans/d160-ka1-kit-replies/KA-1-D160.md
-c50bf56a1df51bcd6526fb59fccf7eeaadcd45d43f23620a6be5ff2dba729c4c  plans/d161-d163-wording-check/README.md
+caf4b4f3bf49e6a31297347b8a202dec86945ff9ec0e4e1725b79bc15a8a2a96  plans/d161-d163-wording-check/README.md
 d971f2a3d6f2f345387d7b4d1d517bd01465fba026a3d41cecde20f26e08981a  plans/d161-d163-wording-check/RR-1-change1-D163.md
 3e9612d0fc51a1de258f69403dc5e9ba603e54f197ab19ea868ae53a1092186d  plans/d161-d163-wording-check/WC-1-freeze-note.md
 955e8edbd9189694a3fdf4952d43423cc40bf84b85587219e19fadc8a6686da7  plans/d161-d163-wording-check/WORDING-CHECK-v1.sha256
@@ -58,6 +59,7 @@ b8ad5e0333070d36938dad68b20a820484ecc300a1ef7c1fa95d017028ece7a3  plans/d161-d16
 0f5d3348a1c8b65fd09015bf4440c0af1f423913ecfdfbaa73940b4e427ea78f  plans/d161-d163-wording-check/corpus-v2/corpus_v2.json
 b091963f8a3f74f15535ae9fb59abb5d181be04228dbf85144e0b728e64f1517  plans/d161-d163-wording-check/corpus_run.py
 3b7af9f20f5d1c0786e5f20eb04c7fa2daf56581cb1d418e5a82850dc914f78b  plans/d161-d163-wording-check/run_detail.py
+e4cedc6491c80c345e4fe271bca145afb3c98ad487d441df89eeea5a329f8e8a  plans/d161-d163-wording-check/wording_allow_v1.json
 fd1efb571397b9063833d1bf7225ca7da4b3b64abccb11d7d417c996a373b42e  plans/d164-renderer-v06/RENDERER-v06-D164.sha256
 350e3b4b2b84616f1af66e2b0811f968bcd63d6a6fdd68d8cd69a0811685ff65  plans/d164-renderer-v06/RV-6-D164.md
 c54000e7635324f872fc684891262a8cb4b3a86b539e228f7e217b2a300895a1  plans/d59-funding-independence/d59_proposal.md

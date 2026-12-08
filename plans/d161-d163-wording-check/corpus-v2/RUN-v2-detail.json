@@ -1,0 +1,590 @@
+{
+ "checker_sha256": "f22b83fb173e994c335d06cbd8d8da204fa96625d68cc60fabc4796b7a09cd09",
+ "d127_set_alone": {
+  "never": [
+   {
+    "caught": true,
+    "text_n": 0
+   },
+   {
+    "caught": true,
+    "text_n": 1
+   },
+   {
+    "caught": true,
+    "text_n": 2
+   },
+   {
+    "caught": true,
+    "text_n": 3
+   },
+   {
+    "caught": true,
+    "text_n": 4
+   },
+   {
+    "caught": true,
+    "text_n": 5
+   }
+  ],
+  "say": [
+   {
+    "kind": "statistical_inconsistency",
+    "w1_w6_hits": []
+   },
+   {
+    "kind": "proof_gap",
+    "w1_w6_hits": []
+   },
+   {
+    "kind": "registration_departure",
+    "w1_w6_hits": []
+   },
+   {
+    "kind": "risk_of_bias",
+    "w1_w6_hits": []
+   },
+   {
+    "kind": "replication_statement",
+    "w1_w6_hits": []
+   },
+   {
+    "kind": "coding_correction",
+    "w1_w6_hits": []
+   }
+  ]
+ },
+ "patterns_sha256": "684351659287f7a6dccac0a10ca12690c74d0dca4fa3069c1e8805b88ec087a5",
+ "runs": {
+  "corpus_v1": {
+   "blind_to_this_list": false,
+   "corpus_sha256": "46e2eae24366167e2f5c532f8cb907238677f291d54e4b57526878d02f80d57b",
+   "part_i": {
+    "by_rule": {
+     "W1": {
+      "ids_failed": [],
+      "n": 65,
+      "ok": 65
+     },
+     "W6": {
+      "ids_failed": [],
+      "n": 13,
+      "ok": 13
+     },
+     "good": {
+      "ids_failed": [
+       "S123",
+       "S143"
+      ],
+      "n": 67,
+      "ok": 65
+     }
+    },
+    "never_say_items": [
+     {
+      "caught": true,
+      "id": "S001"
+     },
+     {
+      "caught": true,
+      "id": "S002"
+     },
+     {
+      "caught": true,
+      "id": "S003"
+     },
+     {
+      "caught": true,
+      "id": "S004"
+     },
+     {
+      "caught": true,
+      "id": "S005"
+     },
+     {
+      "caught": true,
+      "id": "S006"
+     },
+     {
+      "caught": true,
+      "id": "S007"
+     },
+     {
+      "caught": true,
+      "id": "S008"
+     },
+     {
+      "caught": true,
+      "id": "S009"
+     }
+    ],
+    "say_items": [
+     {
+      "id": "S079",
+      "passes": true
+     },
+     {
+      "id": "S080",
+      "passes": true
+     },
+     {
+      "id": "S081",
+      "passes": true
+     },
+     {
+      "id": "S082",
+      "passes": true
+     },
+     {
+      "id": "S083",
+      "passes": true
+     },
+     {
+      "id": "S084",
+      "passes": true
+     },
+     {
+      "id": "S085",
+      "passes": true
+     },
+     {
+      "id": "S086",
+      "passes": true
+     },
+     {
+      "id": "S087",
+      "passes": true
+     }
+    ]
+   },
+   "part_ii": {
+    "by_rule": {
+     "W1": {
+      "ids_failed": [],
+      "n": 7,
+      "ok": 7
+     },
+     "W2": {
+      "ids_failed": [],
+      "n": 6,
+      "ok": 6
+     },
+     "W3": {
+      "ids_failed": [],
+      "n": 6,
+      "ok": 6
+     },
+     "W4": {
+      "ids_failed": [],
+      "n": 6,
+      "ok": 6
+     },
+     "W5": {
+      "ids_failed": [],
+      "n": 5,
+      "ok": 5
+     },
+     "W6": {
+      "ids_failed": [],
+      "n": 6,
+      "ok": 6
+     },
+     "good": {
+      "ids_failed": [
+       "T057",
+       "T060"
+      ],
+      "n": 36,
+      "ok": 34
+     }
+    },
+    "never_say_items": [
+     {
+      "caught": true,
+      "id": "T001"
+     },
+     {
+      "caught": true,
+      "id": "T006"
+     }
+    ],
+    "say_items": [
+     {
+      "id": "T037",
+      "passes": true
+     },
+     {
+      "id": "T043",
+      "passes": true
+     },
+     {
+      "id": "T049",
+      "passes": true
+     },
+     {
+      "id": "T055",
+      "passes": true
+     },
+     {
+      "id": "T061",
+      "passes": true
+     },
+     {
+      "id": "T067",
+      "passes": true
+     }
+    ]
+   }
+  },
+  "corpus_v2": {
+   "blind_to_this_list": true,
+   "corpus_sha256": "0f5d3348a1c8b65fd09015bf4440c0af1f423913ecfdfbaa73940b4e427ea78f",
+   "part_i": {
+    "by_rule": {
+     "W1": {
+      "ids_failed": [
+       "S007",
+       "S011",
+       "S012",
+       "S013",
+       "S015",
+       "S016",
+       "S017",
+       "S019",
+       "S021",
+       "S023",
+       "S025",
+       "S027",
+       "S028",
+       "S034",
+       "S041",
+       "S050",
+       "S053",
+       "S054",
+       "S055",
+       "S056",
+       "S057",
+       "S058",
+       "S063",
+       "S064",
+       "S066",
+       "S068",
+       "S070",
+       "S071",
+       "S072",
+       "S073",
+       "S080"
+      ],
+      "n": 82,
+      "ok": 51
+     },
+     "W6": {
+      "ids_failed": [
+       "S086",
+       "S089",
+       "S090",
+       "S094",
+       "S096"
+      ],
+      "n": 16,
+      "ok": 11
+     },
+     "good": {
+      "ids_failed": [
+       "S116",
+       "S132",
+       "S134",
+       "S135",
+       "S138",
+       "S139",
+       "S163",
+       "S164",
+       "S177"
+      ],
+      "n": 83,
+      "ok": 74
+     }
+    },
+    "never_say_items": [
+     {
+      "caught": true,
+      "id": "S001"
+     },
+     {
+      "caught": true,
+      "id": "S002"
+     },
+     {
+      "caught": true,
+      "id": "S003"
+     },
+     {
+      "caught": true,
+      "id": "S004"
+     },
+     {
+      "caught": true,
+      "id": "S005"
+     },
+     {
+      "caught": true,
+      "id": "S006"
+     },
+     {
+      "caught": true,
+      "id": "S008"
+     },
+     {
+      "caught": true,
+      "id": "S077"
+     }
+    ],
+    "say_items": [
+     {
+      "id": "S099",
+      "passes": true
+     },
+     {
+      "id": "S100",
+      "passes": true
+     },
+     {
+      "id": "S101",
+      "passes": true
+     },
+     {
+      "id": "S102",
+      "passes": true
+     },
+     {
+      "id": "S103",
+      "passes": true
+     },
+     {
+      "id": "S104",
+      "passes": true
+     },
+     {
+      "id": "S105",
+      "passes": true
+     },
+     {
+      "id": "S106",
+      "passes": true
+     },
+     {
+      "id": "S107",
+      "passes": true
+     },
+     {
+      "id": "S108",
+      "passes": true
+     }
+    ]
+   },
+   "part_ii": {
+    "by_rule": {
+     "W1": {
+      "ids_failed": [
+       "T029",
+       "T041"
+      ],
+      "n": 8,
+      "ok": 6
+     },
+     "W2": {
+      "ids_failed": [],
+      "n": 7,
+      "ok": 7
+     },
+     "W3": {
+      "ids_failed": [],
+      "n": 6,
+      "ok": 6
+     },
+     "W4": {
+      "ids_failed": [],
+      "n": 6,
+      "ok": 6
+     },
+     "W5": {
+      "ids_failed": [],
+      "n": 5,
+      "ok": 5
+     },
+     "W6": {
+      "ids_failed": [
+       "T051"
+      ],
+      "n": 6,
+      "ok": 5
+     },
+     "good": {
+      "ids_failed": [
+       "T001"
+      ],
+      "n": 37,
+      "ok": 36
+     }
+    },
+    "never_say_items": [
+     {
+      "caught": true,
+      "id": "T065"
+     }
+    ],
+    "say_items": [
+     {
+      "id": "T001",
+      "passes": false
+     },
+     {
+      "id": "T015",
+      "passes": true
+     },
+     {
+      "id": "T028",
+      "passes": true
+     },
+     {
+      "id": "T052",
+      "passes": true
+     },
+     {
+      "id": "T056",
+      "passes": true
+     },
+     {
+      "id": "T064",
+      "passes": true
+     }
+    ]
+   }
+  },
+  "redteam_v1": {
+   "blind_to_this_list": false,
+   "part_i": {
+    "by_rule": {
+     "W1": {
+      "ids_failed": [],
+      "n": 103,
+      "ok": 103
+     },
+     "W6": {
+      "ids_failed": [],
+      "n": 16,
+      "ok": 16
+     },
+     "good": {
+      "ids_failed": [
+       "RG18",
+       "RG105"
+      ],
+      "n": 128,
+      "ok": 126
+     }
+    },
+    "never_say_items": [
+     {
+      "caught": true,
+      "id": "RS10"
+     },
+     {
+      "caught": true,
+      "id": "RS30"
+     },
+     {
+      "caught": true,
+      "id": "RS34"
+     }
+    ],
+    "say_items": [
+     {
+      "id": "RG28",
+      "passes": true
+     },
+     {
+      "id": "RG29",
+      "passes": true
+     },
+     {
+      "id": "RG30",
+      "passes": true
+     },
+     {
+      "id": "RG31",
+      "passes": true
+     },
+     {
+      "id": "RG32",
+      "passes": true
+     },
+     {
+      "id": "RG34",
+      "passes": true
+     }
+    ]
+   },
+   "part_ii": {
+    "by_rule": {
+     "W2": {
+      "ids_failed": [],
+      "n": 15,
+      "ok": 15
+     },
+     "W3": {
+      "ids_failed": [],
+      "n": 15,
+      "ok": 15
+     },
+     "W4": {
+      "ids_failed": [],
+      "n": 15,
+      "ok": 15
+     },
+     "W5": {
+      "ids_failed": [],
+      "n": 17,
+      "ok": 17
+     },
+     "good": {
+      "ids_failed": [],
+      "n": 18,
+      "ok": 18
+     }
+    },
+    "never_say_items": [],
+    "say_items": [
+     {
+      "id": "RU1",
+      "passes": true
+     },
+     {
+      "id": "RU2",
+      "passes": true
+     },
+     {
+      "id": "RU3",
+      "passes": true
+     },
+     {
+      "id": "RU4",
+      "passes": true
+     },
+     {
+      "id": "RU5",
+      "passes": true
+     },
+     {
+      "id": "RU6",
+      "passes": true
+     },
+     {
+      "id": "RU7",
+      "passes": true
+     }
+    ]
+   }
+  }
+ }
+}

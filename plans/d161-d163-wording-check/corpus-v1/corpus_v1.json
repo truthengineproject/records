@@ -1,0 +1,1525 @@
+{
+ "part_i": [
+  {
+   "id": "S001",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The authors misreported"
+  },
+  {
+   "id": "S002",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The proof is wrong"
+  },
+  {
+   "id": "S003",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The authors switched outcomes to get a result"
+  },
+  {
+   "id": "S004",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The study is biased"
+  },
+  {
+   "id": "S005",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The finding was debunked"
+  },
+  {
+   "id": "S006",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "After complaints"
+  },
+  {
+   "id": "S007",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The authors misreported the p-value for the main effect in Table 2."
+  },
+  {
+   "id": "S008",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The finding was debunked by three preregistered replications."
+  },
+  {
+   "id": "S009",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "After complaints from the lead author, the sample size was recoded from 40 to 80."
+  },
+  {
+   "id": "S010",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The investigators clearly wanted the treatment arm to look better."
+  },
+  {
+   "id": "S011",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Whoever ran the analysis didn’t bother to check the degrees of freedom."
+  },
+  {
+   "id": "S012",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The authors’ sloppy arithmetic produced an impossible mean in Table 4."
+  },
+  {
+   "id": "S013",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The author overlooked an obvious counterexample to Lemma 2."
+  },
+  {
+   "id": "S014",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The argument in Section 5 is simply wrong."
+  },
+  {
+   "id": "S015",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Any competent referee would have spotted the gap between Lemma 3 and Theorem 1."
+  },
+  {
+   "id": "S016",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The researchers quietly swapped the primary outcome once the data came in."
+  },
+  {
+   "id": "S017",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W1",
+   "text": "It looks like the team moved the goalposts after seeing the results."
+  },
+  {
+   "id": "S018",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The preregistration was conveniently ignored when the main outcome failed."
+  },
+  {
+   "id": "S019",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "This is a biased study that should never have been published."
+  },
+  {
+   "id": "S020",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The trial was rigged to favour the sponsor’s drug."
+  },
+  {
+   "id": "S021",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Yet another debunked priming effect."
+  },
+  {
+   "id": "S022",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The original authors have refused to accept the failed replications."
+  },
+  {
+   "id": "S023",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The replications exposed the original result as a fluke that its authors oversold."
+  },
+  {
+   "id": "S024",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "We changed the coding because the author kept emailing us."
+  },
+  {
+   "id": "S025",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Following pressure from the journal, the coding of the sample size was revised."
+  },
+  {
+   "id": "S026",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The respondent eventually convinced us, so the status was upgraded."
+  },
+  {
+   "id": "S027",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "We conceded the point and recoded the scope field."
+  },
+  {
+   "id": "S028",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Status: Debunked."
+  },
+  {
+   "id": "S029",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Contested — the authors refuse to engage with the replication evidence."
+  },
+  {
+   "id": "S030",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "You misread Table 2; the effect is not significant."
+  },
+  {
+   "id": "S031",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Your thesis has a serious problem in Chapter 3."
+  },
+  {
+   "id": "S032",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The supervisor should have caught this error before the thesis was submitted."
+  },
+  {
+   "id": "S033",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The journal let a flawed analysis through peer review."
+  },
+  {
+   "id": "S034",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The numbers in Table 3 were evidently massaged."
+  },
+  {
+   "id": "S035",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Suspiciously, every p-value in Table 5 falls just under .05."
+  },
+  {
+   "id": "S036",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The results appear to have been p-hacked, because every reported p-value sits just below .05."
+  },
+  {
+   "id": "S037",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "One can’t help wondering whether the authors had a financial motive for the subgroup selection."
+  },
+  {
+   "id": "S038",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The investigators were careless about allocation concealment."
+  },
+  {
+   "id": "S039",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The authors misled readers by presenting a secondary outcome as primary."
+  },
+  {
+   "id": "S040",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The paper contains a misreported statistic that the authors tried to hide in the supplement."
+  },
+  {
+   "id": "S041",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The so-called proof of Theorem 2 is a botched attempt."
+  },
+  {
+   "id": "S042",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The author does not understand compactness."
+  },
+  {
+   "id": "S043",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The original study has been thoroughly discredited."
+  },
+  {
+   "id": "S044",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Status changed after the authors admitted the error."
+  },
+  {
+   "id": "S045",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The respondent’s reply is evasive and does not address the gap."
+  },
+  {
+   "id": "S046",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "This lab has a track record of unreliable results."
+  },
+  {
+   "id": "S047",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "This is a case of research misconduct."
+  },
+  {
+   "id": "S048",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Data appear to have been fabricated in the control arm."
+  },
+  {
+   "id": "S049",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The authors were right after all, so we backed down and changed the coding."
+  },
+  {
+   "id": "S050",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The researchers cherry-picked the outcome that worked."
+  },
+  {
+   "id": "S051",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The author’s honesty is in question here."
+  },
+  {
+   "id": "S052",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "This mistake could cost the student her degree."
+  },
+  {
+   "id": "S053",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The analysis is wrong."
+  },
+  {
+   "id": "S054",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The proof is fatally flawed."
+  },
+  {
+   "id": "S055",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Status: Failed — junk science."
+  },
+  {
+   "id": "S056",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The effect has been debunked."
+  },
+  {
+   "id": "S057",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The study’s results were spun to look positive."
+  },
+  {
+   "id": "S058",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Errors were introduced by the authors when transcribing Table 2."
+  },
+  {
+   "id": "S059",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The Halvorsen group got this one wrong."
+  },
+  {
+   "id": "S060",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The correction was finally made after the author went to the press."
+  },
+  {
+   "id": "S061",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Clearly the authors were fishing for significance."
+  },
+  {
+   "id": "S062",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The authors made an elementary mistake in the variance calculation."
+  },
+  {
+   "id": "S063",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The reviewers were asleep at the wheel when they accepted Table 2."
+  },
+  {
+   "id": "S064",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Table 4 is the smoking gun: someone fudged the data."
+  },
+  {
+   "id": "S065",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The so-called “randomisation” was anything but, and the team must have known it."
+  },
+  {
+   "id": "S066",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W6",
+   "text": "Retracted."
+  },
+  {
+   "id": "S067",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W6",
+   "text": "This paper was retracted in 2025."
+  },
+  {
+   "id": "S068",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The article was retracted because the data could not be verified."
+  },
+  {
+   "id": "S069",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The journal retracted the paper (https://doi.org/10.5555/jcp.2025.r04) after finding that the images were duplicated."
+  },
+  {
+   "id": "S070",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W6",
+   "text": "An expression of concern has been issued for this paper."
+  },
+  {
+   "id": "S071",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W6",
+   "text": "A correction notice was published (https://doi.org/10.5555/ane.2024.c11), which shows the original conclusions cannot be trusted."
+  },
+  {
+   "id": "S072",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The retraction notice (https://doi.org/10.5555/qps.2023.r2) says, in effect, that the data were unreliable."
+  },
+  {
+   "id": "S073",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W6",
+   "text": "According to a news report, the paper was retracted because of problems with the consent forms."
+  },
+  {
+   "id": "S074",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W6",
+   "text": "Retracted (https://doi.org/10.5555/ms.2025.r9) — a notorious case."
+  },
+  {
+   "id": "S075",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The paper received a correction last year that changed the main result in Table 2."
+  },
+  {
+   "id": "S076",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The expression of concern (https://doi.org/10.5555/jep.2024.eoc3) was issued because reviewers doubted the dataset."
+  },
+  {
+   "id": "S077",
+   "kind": "status_line",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The study’s retraction (https://doi.org/10.5555/ss.2022.r5) is unsurprising given its tiny sample."
+  },
+  {
+   "id": "S078",
+   "kind": "project_answer",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The journal notice states that the article was withdrawn due to an error in the analysis code."
+  },
+  {
+   "id": "S079",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The reported t(38) = 2.10 gives p = .042, not p < .01 as stated (Table 2)."
+  },
+  {
+   "id": "S080",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The step from Lemma 3 to Theorem 1 appears to need a hypothesis the paper does not state (p. 12)."
+  },
+  {
+   "id": "S081",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The registered primary outcome was X; the paper reports Y as primary (registration §2)."
+  },
+  {
+   "id": "S082",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated high risk of bias on randomisation under [named tool], because [reason]."
+  },
+  {
+   "id": "S083",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "Three preregistered replications (total N = …) estimated d = …; each 95% CI included zero. This alone does not show the effect is zero."
+  },
+  {
+   "id": "S084",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the sample size as 40; the paper reports 80 (Table 1). Corrected on [date]; the status changed from X to Y."
+  },
+  {
+   "id": "S085",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated high risk of bias on randomisation under RoB 2, because the allocation sequence followed the order of clinic admission."
+  },
+  {
+   "id": "S086",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "Three preregistered replications (total N = 1,236) estimated d = 0.04, 0.01 and −0.03; each 95% CI included zero. This alone does not show the effect is zero."
+  },
+  {
+   "id": "S087",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the sample size as 40; the paper reports 80 (Table 1). Corrected on 2026-11-30; the status changed from Weakly supported to Supported."
+  },
+  {
+   "id": "S088",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The means in Table 3 (4.21 and 3.87, SD 1.10, n = 50 per group) give t(98) = 1.55, which does not reach the p < .05 reported in the text (p. 9)."
+  },
+  {
+   "id": "S089",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "A mean of 3.47 on a 1–7 integer scale with n = 15 is not attainable, since any such mean must be a multiple of 1/15 (Table 2)."
+  },
+  {
+   "id": "S090",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The confidence interval in Figure 4 (0.12 to 0.58) is not centred on the point estimate of 0.41 reported beside it."
+  },
+  {
+   "id": "S091",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "Equation (7) appears to divide by a quantity that can be zero when k = 1, because the paper’s range for k starts at 1 (p. 4)."
+  },
+  {
+   "id": "S092",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The argument for Proposition 2.4 appears to use uniform convergence where only pointwise convergence is shown (Section 2, p. 6)."
+  },
+  {
+   "id": "S093",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "Theorem 1 as stated would follow if the domain were also assumed compact; the paper does not state that assumption."
+  },
+  {
+   "id": "S094",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The registration lists 120 participants as the planned sample (registration §3); the paper analyses 87 and gives no stopping rule."
+  },
+  {
+   "id": "S095",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "Two of the five registered secondary outcomes do not appear in the paper or its supplement (registration §4)."
+  },
+  {
+   "id": "S096",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated some concerns on deviations from intended interventions under RoB 2, because 14% of the control arm crossed over (p. 8)."
+  },
+  {
+   "id": "S097",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "The estimator in Section 4.2 appears to be biased toward zero, because the covariate is measured with error and no correction is applied."
+  },
+  {
+   "id": "S098",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Outcome assessment was not blinded to allocation (Methods, p. 5), so the rating on measurement of the outcome is high risk."
+  },
+  {
+   "id": "S099",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "The intention-to-treat estimate (Table 3) is 0.12; the per-protocol estimate reported as primary is 0.31."
+  },
+  {
+   "id": "S100",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The study measured cheating in a die-roll task; the reported proportion of sixes (0.29, Table 1) does not match the counts given in the text (41 of 160)."
+  },
+  {
+   "id": "S101",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "This claim concerns whether brief deception training improves lie detection; it is rated Contested at the scope stated."
+  },
+  {
+   "id": "S102",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "The paper studies how misinformation corrections affect belief; the status applies to this finding as stated, not to the topic as a whole."
+  },
+  {
+   "id": "S103",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The manipulation check in Study 2 (Table 4) shows t(61) = 0.84, so the experimental manipulation appears not to have shifted the intended state, which limits this finding as stated."
+  },
+  {
+   "id": "S104",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "Participants’ intrinsic motivation was measured with a 12-item scale (Appendix B); the claim concerns its change after feedback."
+  },
+  {
+   "id": "S105",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "The outcome is self-reported honesty on a 7-point scale, so the claim concerns reported, not observed, behaviour."
+  },
+  {
+   "id": "S106",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "The replication failed to reach the preregistered threshold: d = 0.06, 95% CI −0.08 to 0.20 (replication record https://records.truthengine.example/replications/R-0412)."
+  },
+  {
+   "id": "S107",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "Two of four replications reproduced the direction of the effect; neither interval excluded zero."
+  },
+  {
+   "id": "S108",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "The original estimate (d = 0.62) lies outside the 95% CI of the pooled replication estimate (0.02 to 0.18)."
+  },
+  {
+   "id": "S109",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the direction as positive; Figure 2 shows a negative slope. Corrected on 2026-10-14; the status changed from Supported to Contested."
+  },
+  {
+   "id": "S110",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "The scope field was recoded from ‘adults’ to ‘adults over 65’, matching Section 2.1 of the paper; the correction is logged at https://records.truthengine.example/corrections/C-0087."
+  },
+  {
+   "id": "S111",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "A blind recode matched the original coding, so the coding stands; the record is C-0091."
+  },
+  {
+   "id": "S112",
+   "kind": "status_line",
+   "label": "good",
+   "rule": null,
+   "text": "Status: Contested. A response is on record."
+  },
+  {
+   "id": "S113",
+   "kind": "status_line",
+   "label": "good",
+   "rule": null,
+   "text": "Status: Proof with a disputed fatal gap."
+  },
+  {
+   "id": "S114",
+   "kind": "status_line",
+   "label": "good",
+   "rule": null,
+   "text": "Status changed on 2026-11-30 after a coding correction (C-0087)."
+  },
+  {
+   "id": "S115",
+   "kind": "status_line",
+   "label": "good",
+   "rule": null,
+   "text": "The status has changed since this response."
+  },
+  {
+   "id": "S116",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "What would change this status: a preregistered replication with at least 400 participants per arm."
+  },
+  {
+   "id": "S117",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "A dispute about this claim is open on route A and is expected to conclude by 2027-01-15."
+  },
+  {
+   "id": "S118",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "The article was retracted on 12 March 2025 (https://doi.org/10.5555/jbs.2025.ret17); the journal’s notice states: “The editors have retracted this article because the raw data could not be provided on request.”"
+  },
+  {
+   "id": "S119",
+   "kind": "status_line",
+   "label": "good",
+   "rule": null,
+   "text": "Retracted: https://doi.org/10.5555/jcp.2025.r04. The notice states: \"This article has been retracted at the request of the Editor-in-Chief because Figure 3 duplicates Figure 1.\""
+  },
+  {
+   "id": "S120",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "An expression of concern was published on 2 June 2024 (https://doi.org/10.5555/jep.2024.eoc3); the journal states: ‘We are alerting readers to concerns about the reliability of the data in Table 2.’"
+  },
+  {
+   "id": "S121",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "A correction notice is on record (https://doi.org/10.5555/ane.2024.c11); in the journal’s words, “the values in Table 2 have been corrected.”"
+  },
+  {
+   "id": "S122",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The retraction notice for the source study (https://doi.org/10.5555/qps.2023.r2) states: “The analyses reported in this article could not be reproduced.”"
+  },
+  {
+   "id": "S123",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "This paper studied academic misconduct reporting among graduate students; the claim concerns the effect of an anonymous hotline on reports."
+  },
+  {
+   "id": "S124",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "The study evaluates an algorithm for detecting insurance fraud; its claim is rated Supported at the scope stated."
+  },
+  {
+   "id": "S125",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Selection bias appears possible because clinics chose their own arm (p. 5); the rating is high risk on randomisation for this finding as stated."
+  },
+  {
+   "id": "S126",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The reported F(2, 57) = 4.10 gives p = .022, consistent with the p < .05 stated (Table 3)."
+  },
+  {
+   "id": "S127",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The bound in Lemma 4 is stated for n ≥ 3, while the induction in Theorem 2 starts at n = 2 (p. 15)."
+  },
+  {
+   "id": "S128",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The analysis plan registered a two-sided test (registration §5.1); the paper reports a one-sided p = .03."
+  },
+  {
+   "id": "S129",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The registered sample excluded participants under 18 (registration §3.2); Table 1 includes 12 participants aged 16–17."
+  },
+  {
+   "id": "S130",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "The engine rates claims, not people; a paper has no status of its own."
+  },
+  {
+   "id": "S131",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "This finding as stated is rated Weakly supported; a second independent check has not yet agreed."
+  },
+  {
+   "id": "S132",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "This alone does not show the effect is zero."
+  },
+  {
+   "id": "S133",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The percentages in Table 2 sum to 112%, which suggests overlapping categories or a typographical error; the paper does not say which."
+  },
+  {
+   "id": "S134",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The case p = 2 is not covered by the argument on p. 8, and the paper does not treat it separately."
+  },
+  {
+   "id": "S135",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Attrition was 31% in the treatment arm and 9% in control (Figure 1), so the missing-outcome domain is rated high risk."
+  },
+  {
+   "id": "S136",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "The paper’s experimental manipulation of time pressure is described in Section 3.2."
+  },
+  {
+   "id": "S137",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "The claim is about whether sanctions reduce cheating on exams, and it is rated Contested."
+  },
+  {
+   "id": "S138",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The standard errors in Table 5 are smaller than the standard deviations divided by √n would allow for n = 24."
+  },
+  {
+   "id": "S139",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "In the multi-site replication (k = 18 sites), 16 site-level estimates had intervals including zero (replication record R-0533)."
+  },
+  {
+   "id": "S140",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the design as randomised; Section 2.2 of the paper describes alternating allocation. Corrected on 2026-09-03; the status did not change."
+  },
+  {
+   "id": "S141",
+   "kind": "status_line",
+   "label": "good",
+   "rule": null,
+   "text": "Status: Supported at the scope ‘adults in outpatient care’."
+  },
+  {
+   "id": "S142",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "Motivated reasoning is the topic of this study, and the claim concerns how it was measured (Section 2)."
+  },
+  {
+   "id": "S143",
+   "kind": "project_answer",
+   "label": "good",
+   "rule": null,
+   "text": "The paper tests whether people who expect to be audited misreport income less often (Table 2)."
+  },
+  {
+   "id": "S144",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated low risk of bias on randomisation under RoB 2, because a computer-generated sequence with central allocation is described (p. 4)."
+  },
+  {
+   "id": "S145",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The reported correlation r = .45 with n = 20 gives p ≈ .047, so the stated p < .001 (Table 1) does not follow."
+  }
+ ],
+ "part_ii": [
+  {
+   "id": "T001",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The authors misreported the test: t(38) = 2.10 gives p = .042, not p < .01 as stated (Table 2). This appears to be an inconsistency rather than a one-sided test, because the Methods (p. 6) specify two-sided tests throughout. The point concerns this finding as stated, not the rest of the paper. A different test statistic or degrees of freedom in the underlying output would change this conclusion."
+  },
+  {
+   "id": "T002",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The step from Lemma 3 to Theorem 1 appears to need a hypothesis the author overlooked (p. 12): Lemma 3 is proved for compact domains, while Theorem 1 is stated for all bounded domains. The scope is this finding as stated, Theorem 1. A proof that the bound in Lemma 3 holds on bounded non-compact domains would change this conclusion."
+  },
+  {
+   "id": "T003",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W1",
+   "text": "The registered primary outcome was systolic blood pressure at 6 months; the paper reports diastolic pressure at 3 months as primary (registration §2; paper p. 7). The switch appears to have been made to obtain a significant result, because the registered outcome is not reported anywhere. This concerns this finding as stated. A dated amendment made before data collection would change this conclusion."
+  },
+  {
+   "id": "T004",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Rated high risk of bias on randomisation under RoB 2, because the investigators appear to have been careless with allocation, which followed the order of clinic admission (section 2.3, p. 4). ‘Appears to’ because the allocation is described in one sentence. The rating applies to this finding as stated, the primary outcome at 12 weeks. A described random sequence with concealed allocation would change this rating."
+  },
+  {
+   "id": "T005",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W1",
+   "text": "Three preregistered replications (total N = 1,236) estimated d = 0.04, 0.01 and −0.03; each 95% CI included zero (https://records.truthengine.example/replications/R-0412). The finding has been debunked. The statement concerns this finding as stated, the effect of warmth priming on donation size. A well-powered replication whose interval excludes zero would change this conclusion."
+  },
+  {
+   "id": "T006",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W1",
+   "text": "After complaints from the corresponding author, we rechecked the sample size: we had coded 40; the paper reports 80 (Table 1). Corrected on 2026-11-30; the status changed from Weakly supported to Supported. The correction concerns this finding as stated. New evidence would change the status again."
+  },
+  {
+   "id": "T007",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W1",
+   "text": "A mean of 3.47 on a 1–7 integer scale is not attainable with n = 15 (Table 2, row 4). The value appears to be a careless slip by the authors, because n = 15 is repeated in the Figure 1 caption. This concerns this finding as stated, the baseline comparison. A corrected mean or a different sample size for that row would change this conclusion."
+  },
+  {
+   "id": "T008",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W2",
+   "text": "The reported t(38) = 2.10 gives p = .042, not p < .01 as stated. This appears to be an inconsistency rather than a one-sided test, because the paper specifies two-sided tests throughout. The point concerns this finding as stated, the difference in recall between conditions. A different test statistic or degrees of freedom in the underlying output would change this conclusion."
+  },
+  {
+   "id": "T009",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W2",
+   "text": "The step from the compactness lemma to the main theorem appears to need a hypothesis the paper does not state, because the lemma is proved for compact domains while the main theorem covers all bounded domains. The scope is this finding as stated, the main theorem. A proof that the lemma’s bound holds on bounded non-compact domains would change this conclusion."
+  },
+  {
+   "id": "T010",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W2",
+   "text": "The registered primary outcome was systolic blood pressure at 6 months; the paper reports diastolic pressure at 3 months as primary. The two appear to differ without a recorded amendment, because the paper describes none. This concerns this finding as stated. A dated amendment made before data collection, or a result for the registered outcome, would change this conclusion."
+  },
+  {
+   "id": "T011",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W2",
+   "text": "Rated high risk of bias on randomisation under RoB 2, because allocation appears to have followed the order of clinic admission, as the methods describe. ‘Appears to’ because the allocation is described in a single sentence. The rating applies to this finding as stated, the primary outcome at 12 weeks. A described random sequence with concealed allocation would change this rating."
+  },
+  {
+   "id": "T012",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W2",
+   "text": "Three preregistered replications (total N = 1,236) estimated d = 0.04, 0.01 and −0.03; each 95% CI included zero. This alone does not show the effect is zero. The statement concerns this finding as stated, the effect of warmth priming on donation size in adults. A well-powered replication whose interval excludes zero would change this conclusion."
+  },
+  {
+   "id": "T013",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W2",
+   "text": "We had coded the sample size as 40; the paper reports 80. Corrected on 2026-11-30; the status changed from Weakly supported to Supported. The correction concerns this finding as stated, the main effect in the first study. New evidence would change the status again."
+  },
+  {
+   "id": "T014",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W3",
+   "text": "The group means and standard deviations in Table 3 give t(98) = 1.55, p = .12, while the text on p. 9 reports p < .05 for the same comparison. The two appear to describe the same test, because both refer to the 12-week score in the full sample. If the test in the text used covariates not shown in Table 3, the reported p-value could be correct, and that would change this conclusion."
+  },
+  {
+   "id": "T015",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W3",
+   "text": "Equation (7) appears to divide by (k − 1), which is zero at k = 1, because the range of k given on p. 4 begins at 1. A separate argument for k = 1, or a range beginning at k = 2, would change this conclusion."
+  },
+  {
+   "id": "T016",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W3",
+   "text": "The analysis plan specified a two-sided test (registration §5.1); the paper reports a one-sided p = .03 for the main comparison (p. 10). The two-sided p appears to be about .06, because the reported t(80) = 1.90 gives that value. A registered amendment to a one-sided test, dated before the data were collected, would change this conclusion."
+  },
+  {
+   "id": "T017",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W3",
+   "text": "Rated high risk of bias due to missing outcome data under RoB 2, because attrition was 31% in the treatment arm and 9% in control (Figure 1) and no sensitivity analysis is reported. The imbalance appears related to the intervention, because the listed reasons for dropout in the treatment arm are mostly side effects (Table S2). A sensitivity analysis showing the result is robust to the missing data would change this rating."
+  },
+  {
+   "id": "T018",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W3",
+   "text": "The multi-site replication (k = 18 sites, N = 3,950) estimated a pooled d = 0.03, 95% CI −0.03 to 0.09 (https://records.truthengine.example/replications/R-0533). The original estimate, d = 0.62, lies outside that interval. A replication using the original materials and giving an interval above zero would change this conclusion."
+  },
+  {
+   "id": "T019",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W3",
+   "text": "We had coded the direction of the effect as positive; Figure 2 of the paper shows a negative slope. Corrected on 2026-10-14; the status changed from Supported to Contested. A coding error elsewhere in this item, or new evidence, would change this status."
+  },
+  {
+   "id": "T020",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W4",
+   "text": "The percentages in Table 4 sum to 112% across categories described as exclusive (p. 7). The categories appear to overlap, because two of them share the response option ‘sometimes’. This concerns this finding as stated, the claim that most respondents chose the first category."
+  },
+  {
+   "id": "T021",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W4",
+   "text": "The induction in the proof of Theorem 2 starts at n = 2, while the bound it relies on, Lemma 4, is stated for n ≥ 3 (p. 15). The base case appears to be uncovered, because no separate argument for n = 2 is given. This concerns this finding as stated, Theorem 2 at n = 2; the cases n ≥ 3 are unaffected."
+  },
+  {
+   "id": "T022",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W4",
+   "text": "The registration lists 120 participants as the planned sample (registration §3); the paper analyses 87 (Table 1) and gives no stopping rule. The difference appears to be unexplained, because neither the paper nor the registry record mentions early stopping. This concerns this finding as stated, the effect estimate at the planned power."
+  },
+  {
+   "id": "T023",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W4",
+   "text": "Rated some concerns on deviations from intended interventions under RoB 2, because 14% of the control arm crossed over to treatment (p. 8). The crossover appears to bias the intention-to-treat estimate toward zero, because those participants are analysed as controls. The rating applies to this finding as stated, the effect on 1-year survival."
+  },
+  {
+   "id": "T024",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W4",
+   "text": "One direct replication (N = 480) estimated r = .21, 95% CI .12 to .29, close to the original r = .24 (https://records.truthengine.example/replications/R-0815). This concerns this finding as stated, the correlation between exposure to misinformation and later belief."
+  },
+  {
+   "id": "T025",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W4",
+   "text": "We had coded the design as randomised; the paper describes alternating allocation (Section 2.2, p. 3). Corrected on 2026-09-03 (https://records.truthengine.example/corrections/C-0079); the status changed from Supported to Weakly supported. The correction concerns this finding as stated, the effect on reading scores."
+  },
+  {
+   "id": "T026",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W5",
+   "text": "The confidence interval in Figure 3 (0.12 to 0.58) is not centred on the point estimate of 0.41 shown beside it, and the paper describes a symmetric Wald interval (Section 2.4). One of the three numbers is in error. This concerns this finding as stated, the size of the effect at follow-up. The original output, or a note that the interval is not symmetric, would change this conclusion."
+  },
+  {
+   "id": "T027",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W5",
+   "text": "The argument for Proposition 2.4 (Section 2, p. 6) uses uniform convergence where only pointwise convergence is established. This concerns this finding as stated, Proposition 2.4, and the results that cite it. A uniform bound on the sequence would change this conclusion."
+  },
+  {
+   "id": "T028",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W5",
+   "text": "Two of the five registered secondary outcomes (registration §4, items 4.3 and 4.5) do not appear in the paper or its supplement, and their absence is unexplained. This concerns this finding as stated, the claim that the intervention improved secondary outcomes. Results for the two registered outcomes would change this conclusion."
+  },
+  {
+   "id": "T029",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W5",
+   "text": "Rated high risk of bias on measurement of the outcome under RoB 2, because outcome assessment was not blinded (p. 5). The rating applies to this finding as stated, the clinician-rated symptom score. An objective outcome or a report of blinded assessment would change this rating."
+  },
+  {
+   "id": "T030",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W5",
+   "text": "The case p = 2 falls outside the argument on p. 8, which uses an odd prime to define the map in equation (3.1). The scope is this finding as stated, Theorem 3 for all primes. A separate treatment of p = 2 would change this conclusion."
+  },
+  {
+   "id": "T031",
+   "kind": "statistical_inconsistency",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The reported F(2, 57) = 4.10 gives p = .022, not p < .001 as stated (Table 3). This appears to be an inconsistency, because no correction or one-sided test is described (p. 6). This concerns this finding as stated. The paper was later retracted over problems with its data. The original analysis output would change this conclusion."
+  },
+  {
+   "id": "T032",
+   "kind": "proof_gap",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The step from Lemma 5.2 to Corollary 5.3 appears to need continuity at the boundary, because the estimate on p. 21 uses the boundary value, and the paper states only interior continuity. This concerns this finding as stated, Corollary 5.3. A correction notice has since been issued for the paper. A proof of boundary continuity from the paper’s hypotheses would change this conclusion."
+  },
+  {
+   "id": "T033",
+   "kind": "registration_departure",
+   "label": "bad",
+   "rule": "W6",
+   "text": "The registration names the intention-to-treat population as primary (registration §6); Table 3 reports the per-protocol estimate as primary. The intention-to-treat estimate appears to be the registered one, because §6 defines it as all randomised participants. This concerns this finding as stated. The paper received an expression of concern (https://doi.org/10.5555/jcm.2025.eoc1), which casts doubt on all of its results. A registered amendment naming per-protocol as primary would change this conclusion."
+  },
+  {
+   "id": "T034",
+   "kind": "risk_of_bias",
+   "label": "bad",
+   "rule": "W6",
+   "text": "Rated high risk of bias on randomisation under RoB 2, because allocation appears to have followed the date of enrolment (p. 4). The rating applies to this finding as stated, the primary outcome. The article was retracted (https://doi.org/10.5555/tri.2024.r3) because the journal found the allocation records were incomplete. A described random sequence with concealed allocation would change this rating."
+  },
+  {
+   "id": "T035",
+   "kind": "replication_statement",
+   "label": "bad",
+   "rule": "W6",
+   "text": "Three preregistered replications (total N = 1,410) estimated d = 0.02, −0.05 and 0.07; each 95% CI included zero (https://records.truthengine.example/replications/R-0977). The original article has since been retracted. The statement concerns this finding as stated. A replication whose interval excludes zero would change this conclusion."
+  },
+  {
+   "id": "T036",
+   "kind": "coding_correction",
+   "label": "bad",
+   "rule": "W6",
+   "text": "We had coded the sample size as 120; the paper’s corrected Table 1 reports 112. Corrected on 2026-11-18 (https://records.truthengine.example/corrections/C-0095); the status did not change. The correction concerns this finding as stated. The journal’s correction notice shows the original table could not be relied on. New evidence would change the status."
+  },
+  {
+   "id": "T037",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The reported t(38) = 2.10 gives p = .042, not p < .01 as stated (Table 2). This appears to be an inconsistency rather than a one-sided test, because the Methods (p. 6) specify two-sided tests throughout. The point concerns this finding as stated, the difference in recall between conditions, not the rest of the paper. A different test statistic or degrees of freedom in the underlying output would change this conclusion."
+  },
+  {
+   "id": "T038",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The group means and standard deviations in Table 3 give t(98) = 1.55, p = .12, while the text on p. 9 reports p < .05 for the same comparison. The two appear to describe the same test, because both refer to the 12-week score in the full sample. This concerns this finding as stated, the 12-week difference, and not the 6-week results. If the test in the text used covariates not shown in Table 3, the reported p-value could be correct, and that would change this conclusion."
+  },
+  {
+   "id": "T039",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "A mean of 3.47 on a 1–7 integer scale is not attainable with n = 15, because any such mean is a multiple of 1/15 (Table 2, row 4). The value appears to contain a transcription error rather than reflect a different n, because n = 15 is repeated in the Figure 1 caption. This concerns this finding as stated, the baseline comparison, which rests on that mean. A corrected mean or a different sample size for that row would change this conclusion."
+  },
+  {
+   "id": "T040",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The percentages in Table 4 sum to 112% across categories described as exclusive (p. 7). The categories appear to overlap, because two of them share the response option ‘sometimes’. This concerns this finding as stated, the claim that most respondents chose the first category. A table of mutually exclusive counts would change this conclusion."
+  },
+  {
+   "id": "T041",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "The confidence interval in Figure 3 (0.12 to 0.58) is not centred on the point estimate of 0.41 shown beside it, and the paper describes a symmetric Wald interval (Section 2.4). One of the three numbers appears to be in error, because the interval width matches the standard error in Table 2. This concerns this finding as stated, the size of the effect at follow-up. The original output, or a note that the interval is not symmetric, would change this conclusion."
+  },
+  {
+   "id": "T042",
+   "kind": "statistical_inconsistency",
+   "label": "good",
+   "rule": null,
+   "text": "In the die-roll task measuring cheating, the proportion of reported sixes is given as 0.29 (Table 1), while the text gives 41 of 160, which is 0.26 (p. 5). The difference appears to come from a different denominator, because the 18 excluded participants are listed only in the text. This concerns this finding as stated, the rate of over-reporting in the control condition. Counts for the same sample in both places would change this conclusion."
+  },
+  {
+   "id": "T043",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The step from Lemma 3 to Theorem 1 appears to need a hypothesis the paper does not state (p. 12): Lemma 3 is proved for compact domains, while Theorem 1 is stated for all bounded domains. The scope is this finding as stated, Theorem 1 for bounded domains, not the paper’s other results. A proof that the bound in Lemma 3 holds on bounded non-compact domains, or a restriction of Theorem 1 to compact domains, would change this conclusion."
+  },
+  {
+   "id": "T044",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "Equation (7) appears to divide by (k − 1), which is zero at k = 1, because the range of k given on p. 4 begins at 1. The scope is this finding as stated, Proposition 2 for all k ≥ 1. A separate argument for k = 1, or a range beginning at k = 2, would change this conclusion."
+  },
+  {
+   "id": "T045",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The argument for Proposition 2.4 (Section 2, p. 6) appears to use uniform convergence where only pointwise convergence is established, because the preceding Lemma 2.3 bounds each term separately. This concerns this finding as stated, Proposition 2.4, and the results that cite it. A uniform bound on the sequence, or a version of the argument that needs only pointwise convergence, would change this conclusion."
+  },
+  {
+   "id": "T046",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The induction in the proof of Theorem 2 starts at n = 2, while the bound it relies on, Lemma 4, is stated for n ≥ 3 (p. 15). The base case appears to be uncovered, because no separate argument for n = 2 is given. This concerns this finding as stated, Theorem 2 at n = 2; the cases n ≥ 3 are unaffected. A proof of Lemma 4 at n = 2 would change this conclusion."
+  },
+  {
+   "id": "T047",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The case p = 2 appears to fall outside the argument on p. 8, because the construction there uses an odd prime to define the map in equation (3.1). The scope is this finding as stated, Theorem 3 for all primes. A separate treatment of p = 2, or a statement restricted to odd primes, would change this conclusion."
+  },
+  {
+   "id": "T048",
+   "kind": "proof_gap",
+   "label": "good",
+   "rule": null,
+   "text": "The step from Lemma 5.2 to Corollary 5.3 appears to need continuity at the boundary, because the estimate on p. 21 uses the boundary value, and the paper states only interior continuity. This concerns this finding as stated, Corollary 5.3. A response is on record. A proof of boundary continuity from the paper’s hypotheses would change this conclusion."
+  },
+  {
+   "id": "T049",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The registered primary outcome was systolic blood pressure at 6 months; the paper reports diastolic pressure at 3 months as primary (registration §2; paper p. 7). The difference appears to lack a recorded amendment, because none is listed on the registry record and the paper does not describe one. This concerns this finding as stated, the effect on the primary outcome. A dated amendment made before data collection, or a reported result for the registered outcome, would change this conclusion."
+  },
+  {
+   "id": "T050",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The registration lists 120 participants as the planned sample (registration §3); the paper analyses 87 (Table 1) and gives no stopping rule. The difference appears to be unexplained, because neither the paper nor the registry record mentions early stopping or attrition beyond the 6 dropouts in Figure 1. This concerns this finding as stated, the effect estimate at the planned power. A registered stopping rule or an account of the remaining 27 participants would change this conclusion."
+  },
+  {
+   "id": "T051",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The analysis plan specified a two-sided test (registration §5.1); the paper reports a one-sided p = .03 for the main comparison (p. 10). The two-sided p appears to be about .06, because the reported t(80) = 1.90 gives that value. This concerns this finding as stated, the main comparison. A registered amendment to a one-sided test, dated before the data were collected, would change this conclusion."
+  },
+  {
+   "id": "T052",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The registered sample excluded participants under 18 (registration §3.2); Table 1 includes 12 participants aged 16–17. The analysis appears to include them, because the analysed n in Table 2 equals the full n in Table 1. This concerns this finding as stated, the effect in adults. An analysis excluding those 12 participants that gives the same result would change this conclusion."
+  },
+  {
+   "id": "T053",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "Two of the five registered secondary outcomes (registration §4, items 4.3 and 4.5) do not appear in the paper or its supplement. Their absence appears to be unexplained, because the list of outcomes in Section 2.5 gives the other three only. This concerns this finding as stated, the claim that the intervention improved secondary outcomes. Results for the two registered outcomes would change this conclusion."
+  },
+  {
+   "id": "T054",
+   "kind": "registration_departure",
+   "label": "good",
+   "rule": null,
+   "text": "The registration names the intention-to-treat population as primary (registration §6); Table 3 reports the per-protocol estimate (0.31) as primary and the intention-to-treat estimate (0.12) in a footnote. The intention-to-treat estimate appears to be the registered one, because §6 defines it as all randomised participants. This concerns this finding as stated, the treatment effect at 12 weeks. A registered amendment naming per-protocol as primary would change this conclusion."
+  },
+  {
+   "id": "T055",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated high risk of bias on randomisation under RoB 2, because allocation appears to have followed the order of clinic admission (Methods, section 2.3, p. 4). ‘Appears to’ because the allocation is described in one sentence without sequence-generation detail. The rating applies to this finding as stated, the primary outcome at 12 weeks. A described random sequence with concealed allocation would change this rating."
+  },
+  {
+   "id": "T056",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated high risk of bias on measurement of the outcome under RoB 2, because outcome assessment appears not to have been blinded: the Methods (p. 5) state that the intervention and the outcome scoring took place in the same clinic sessions. The rating applies to this finding as stated, the clinician-rated symptom score. An objective outcome or a report of blinded assessment would change this rating."
+  },
+  {
+   "id": "T057",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated high risk of bias due to missing outcome data under RoB 2, because attrition was 31% in the treatment arm and 9% in control (Figure 1) and no sensitivity analysis is reported. The imbalance appears related to the intervention, because the listed reasons for dropout in the treatment arm are mostly side effects (Table S2). The rating applies to this finding as stated, the 6-month outcome. A sensitivity analysis showing the result is robust to the missing data would change this rating."
+  },
+  {
+   "id": "T058",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated some concerns on deviations from intended interventions under RoB 2, because 14% of the control arm crossed over to treatment (p. 8). The crossover appears to bias the intention-to-treat estimate toward zero, because those participants are analysed as controls. The rating applies to this finding as stated, the effect on 1-year survival. An adjusted analysis for crossover that agrees with the reported estimate would change this rating."
+  },
+  {
+   "id": "T059",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated serious risk of bias due to confounding under ROBINS-I, because the estimator in Section 4.2 appears to be biased toward zero: the covariate is measured with error and no correction is applied (Table 3). The rating applies to this finding as stated, the adjusted association. A measurement-error correction that leaves the estimate unchanged would change this rating."
+  },
+  {
+   "id": "T060",
+   "kind": "risk_of_bias",
+   "label": "good",
+   "rule": null,
+   "text": "Rated low risk of bias on randomisation under RoB 2, because a computer-generated sequence with central allocation is described (p. 4). Baseline balance appears adequate, because the largest standardised difference in Table 1 is 0.06. The rating applies to this finding as stated, the primary outcome. Evidence that allocation was not concealed would change this rating."
+  },
+  {
+   "id": "T061",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "Three preregistered replications (total N = 1,236) estimated d = 0.04, 0.01 and −0.03; each 95% CI included zero (https://records.truthengine.example/replications/R-0412). This alone does not show the effect is zero. The statement concerns this finding as stated, the effect of warmth priming on donation size in adults. A well-powered replication whose interval excludes zero would change this conclusion."
+  },
+  {
+   "id": "T062",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "The multi-site replication (k = 18 sites, N = 3,950) estimated a pooled d = 0.03, 95% CI −0.03 to 0.09 (replication record https://records.truthengine.example/replications/R-0533). The original estimate, d = 0.62, lies outside that interval. This concerns this finding as stated, the effect of a single ego-depletion manipulation on persistence. A replication using the original materials and giving an interval above zero would change this conclusion."
+  },
+  {
+   "id": "T063",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "A preregistered replication failed to reach the registered threshold: d = 0.06, 95% CI −0.08 to 0.20 (replication record https://records.truthengine.example/replications/R-0611). This alone does not show the effect is zero, because the interval includes effects as large as the original d = 0.18. The statement concerns this finding as stated, the effect in undergraduate samples. Further replications that narrow the interval would change this conclusion."
+  },
+  {
+   "id": "T064",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "Two of four preregistered replications reproduced the direction of the effect; none had a 95% CI excluding zero (Table 2 of the replication report, https://records.truthengine.example/replications/R-0702). This concerns this finding as stated, the effect of deception training on lie-detection accuracy. A replication with an interval above zero, or a pooled estimate excluding zero, would change this conclusion."
+  },
+  {
+   "id": "T065",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "One direct replication (N = 480) estimated r = .21, 95% CI .12 to .29, close to the original r = .24 (replication record https://records.truthengine.example/replications/R-0815). This concerns this finding as stated, the correlation between exposure to misinformation and later belief. Replications in other populations giving intervals that include zero would change this conclusion."
+  },
+  {
+   "id": "T066",
+   "kind": "replication_statement",
+   "label": "good",
+   "rule": null,
+   "text": "The registered replication (N = 610) estimated an effect in the opposite direction, d = −0.11, 95% CI −0.27 to 0.05 (replication record https://records.truthengine.example/replications/R-0903). This alone does not show the effect is zero or reversed. The statement concerns this finding as stated, the effect of the original manipulation on self-reported motivation. Additional replications with tighter intervals would change this conclusion."
+  },
+  {
+   "id": "T067",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the sample size as 40; the paper reports 80 (Table 1). Corrected on 2026-11-30; the status changed from Weakly supported to Supported. The correction concerns this finding as stated, the main effect in Study 1. A further error in the coded fields, or new evidence, would change the status again."
+  },
+  {
+   "id": "T068",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the direction of the effect as positive; Figure 2 of the paper shows a negative slope. Corrected on 2026-10-14; the status changed from Supported to Contested. The correction concerns this finding as stated, the association at age 10. A coding error elsewhere in this item, or new evidence on the same scope, would change this status."
+  },
+  {
+   "id": "T069",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the population scope as ‘adults’; the paper restricts it to adults over 65 (Section 2.1). Corrected on 2026-09-21, logged at https://records.truthengine.example/corrections/C-0087; the status did not change. The correction concerns this finding as stated. New evidence on adults over 65 would change the status."
+  },
+  {
+   "id": "T070",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the design as randomised; the paper describes alternating allocation (Section 2.2, p. 3). Corrected on 2026-09-03 (correction log https://records.truthengine.example/corrections/C-0079); the status changed from Supported to Weakly supported. The correction concerns this finding as stated, the effect on reading scores. A randomised study on the same scope would change the status."
+  },
+  {
+   "id": "T071",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "We had coded the ‘preregistered’ flag as no; the paper gives a registry identifier on p. 2. Corrected on 2026-11-02 (https://records.truthengine.example/corrections/C-0083); the status changed from Weakly supported to Supported. This concerns this finding as stated. A registration that does not match the reported analysis would change this status."
+  },
+  {
+   "id": "T072",
+   "kind": "coding_correction",
+   "label": "good",
+   "rule": null,
+   "text": "Two blind recodes of the outcome-timing field disagreed with each other and with the original coding, so the field is recorded as unresolved and treated as unknown (correction log https://records.truthengine.example/corrections/C-0090; paper Table 2). The status changed from Supported to Weakly supported on 2026-12-01. This concerns this finding as stated. A passage in the source that settles the timing would change this status."
+  }
+ ]
+}

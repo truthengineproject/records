@@ -1,0 +1,40 @@
+{
+ "note": "Reviewed exceptions to the wording check (RV-7): project-written text whose hit is not about a person. Each entry is one claim, rule and exact matched span (by sha256), with the number of such hits on that claim's page; a different number fails. Approved by the lead's D-row for renderer v0.6; any new hit stops the build.",
+ "allow": [
+  {
+   "claim_id": "CLM-e3f98c6147",
+   "rule": "W1-21",
+   "span_sha256": "aaf2ae0845cc509aa0581a2ee4e818031fd8f634c7709f20806008f0794edaa5",
+   "why": "Asch paradigm: describes the confederates' scripted wrong answers (the stimulus), not any author or researcher",
+   "count": 1
+  },
+  {
+   "claim_id": "CON-2e7f3ac74a",
+   "rule": "W1-09",
+   "span_sha256": "c2820752d64e02b086fec967badc27a5e12b12ededb5a117eff29b667ec01559",
+   "why": "Knobe side-effect effect: the claim is about how people judge intentionality (the research topic), not any author's intent",
+   "count": 1
+  },
+  {
+   "claim_id": "CON-ac392e95d6",
+   "rule": "W1-21",
+   "span_sha256": "59372d0f2012773ac11f1fa713b4967e474da027cd4db635bbf854cb13ad18ae",
+   "why": "Asch paradigm: describes the majority's scripted judgment (the stimulus), not any author or researcher",
+   "count": 1
+  },
+  {
+   "claim_id": "CON-ac392e95d6",
+   "rule": "W1-21",
+   "span_sha256": "aaf2ae0845cc509aa0581a2ee4e818031fd8f634c7709f20806008f0794edaa5",
+   "why": "Asch paradigm: describes the confederates' scripted wrong answers (the stimulus), not any author or researcher",
+   "count": 1
+  },
+  {
+   "claim_id": "EFF-6bd63ce963",
+   "rule": "W1-21",
+   "span_sha256": "aaf2ae0845cc509aa0581a2ee4e818031fd8f634c7709f20806008f0794edaa5",
+   "why": "Asch paradigm: describes the confederates' scripted wrong answers (the stimulus), not any author or researcher",
+   "count": 1
+  }
+ ]
+}

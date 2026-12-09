@@ -1,4 +1,4 @@
-51dc45e0c9b0aa021f78119f0c67de142c5aa5781c50966ae8bb8a012f9979c1  CORRECTIONS.md
+5581ce61740ca869491030a3620f7b277e0ef50803e3630fad0a80cdf87c05e9  CORRECTIONS.md
 a3277dd81edce8d953b391b62a14d856d8497e297c63bf43f4b6b89784aadd66  LICENSE
 d29daae46ef727fe93197115c6ccf22d38bddf6131ecb1e06a551bc513dd0388  LICENSE-CODE
 22d9322862fcdf07516dc62ba5a73f9445f175b7c255cc5dbd19b507730c761d  README.md
@@ -12,7 +12,7 @@ e74d098676131b90400520f031756b796207b837b39e8187159e2d6a53992b9d  examples/pp1-c
 4a7d108320077930fb30cd074cff17189614b9a91564b37083c9660b01728adc  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.alice.btc.calendar.ots
 35019c7b4f077613b5d8dbd8802ed5accec2da3dc73352794035f5f2f4ec2a4a  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.b.pool.ots
 39d6a88e897d68682fcb0f244c550a87a44932128493146f24751e6338c8812b  examples/pp1-change3/opentimestamps/amend-pp1-change3.md.bob.btc.calendar.ots
-62ec45477ca1278731b3be078c7facaae6961cfcb0705405069236cfa2493b0e  plans/README.md
+0b8ed2246f9695785056bcbe80bcf3d5e4454d4be43492e2058d695f69ece1c0  plans/README.md
 d4d58db980d107ce91305e6dd7d203e8e72413277381f5c39ca6c09d8f9e4c4f  plans/d106-funding-classification/D106-funding-classification.md
 b35f174684ba72fbeebb9318594f8a0d198a5841799f322b83054eef75eca0d6  plans/d106-funding-classification/freetsa/D106-funding-classification.md.tsq
 95f764813d5165e46fcd943253fb9f5158672d825efeac8fc49bba132a67cb05  plans/d106-funding-classification/freetsa/D106-funding-classification.md.tsr
@@ -92,6 +92,13 @@ bc2978b273449a70bc38fd39316526847cb9db904cc9c1371a20a48d314bebeb  plans/d168-bl1
 a84de64c2cb4e3a144e4d812fa151f5e58c389fbaa4958d4fbcd81eb46518d85  plans/d169-d170-scope-audit/run2/SA-RR1-run2-seal.md
 b9d695b0d32254c0e27326990cacd6ecac3015933c3a3408682e13d684441e78  plans/d169-d170-scope-audit/run3/SA-RR1-result-run3.md
 976198a7ace65f873377736f45905e1302bd1f9cca49b3269724603f439d2715  plans/d169-d170-scope-audit/run3/SA-RR1-run3-seal.md
+a053bb984b86b9c7231d22657dfac4cc605d127a95aa11f771704d0e0c34b462  plans/d172-cr1-imp/CR-1-IMP-D172.md
+19c6d52e7a996283a232f3387a1031e8b488178ffcfd5186f32581dfdcc41b7e  plans/d172-cr1-imp/CR1-IMP-D172.sha256
+7f56dc89fd192ef6e5b9e89f4752016c05cf3724e4e39f96378a894478074087  plans/d172-cr1-imp/code/cr1_apply.py
+486aac652aa4e2a9a83b31446722b3cdcb9e89adad1f582006eb1aa17b6b0652  plans/d172-cr1-imp/code/cr1_status.py
+d28c9119bc46122ec511eb4651dd691d360da217bfabc865a72edc01bfb4f67c  plans/d172-cr1-imp/code/renderer_patch/apply_cr1_patch.py
+647bd13b95a038efe0cdfc4b8f33016556448740fb47057245e5c38dc49de24f  plans/d172-cr1-imp/code/tests/render_tests.py
+cacaa36c8d95df0831c7d550e42ae1495f044918c61db96238a9b03901611b09  plans/d173-pr3-process-rule/PR-3-D173.md
 c54000e7635324f872fc684891262a8cb4b3a86b539e228f7e217b2a300895a1  plans/d59-funding-independence/d59_proposal.md
 84126ead199787d2644bb320876b9ac75af0fcd2f026b691a383f9586814cef0  plans/d76-teaching-run5-a2/freetsa/run5-amendment-a2.md.tsq
 c4dc46f18caf4b94d29a87081a611c776d3c6cbf1507b30f697df2e6b1529cfa  plans/d76-teaching-run5-a2/freetsa/run5-amendment-a2.md.tsr
@@ -404,6 +411,12 @@ e9ce30da9face9d9ada516e78faf13ada59e307899574f85f3283a1d226e9663  plans/held-bac
 8a906510eb5d4c382f256991feda7e1b7f08759cd269260533a3a0d744ec4fb4  plans/held-back/record-chain/chain-head-58180235f8cc34af/CHAIN_58180235f8cc34af.jsonl.bob.btc.calendar.opentimestamps.org.ots
 7730e70cb211715d74df168c13824e66689d446c613eddad004e308e21b59466  plans/held-back/record-chain/chain-head-58180235f8cc34af/CHAIN_58180235f8cc34af.jsonl.digicert.tsr
 5ea9dec4f4a0a5095e3b545dd3ab150de9b000360e1b990f60dc70af5ccd5aa1  plans/held-back/record-chain/chain-head-58180235f8cc34af/CHAIN_58180235f8cc34af.jsonl.tsq
+925965fdaa8b2a8a887c32f8491560799de70fd529763b960b796656707c3781  plans/held-back/record-chain/chain-head-5850e3fd946dd353/CHAIN_5850e3fd946dd353.jsonl.a.pool.opentimestamps.org.ots
+e3d7d116a2a7a6af3895b53f1324900a25b862e48e8dc2d4f08c11a8d12309e5  plans/held-back/record-chain/chain-head-5850e3fd946dd353/CHAIN_5850e3fd946dd353.jsonl.alice.btc.calendar.opentimestamps.org.ots
+cb37488412efccf4e9d3b76121f368ea3c68c7936cb0b59e29925217a0652d2d  plans/held-back/record-chain/chain-head-5850e3fd946dd353/CHAIN_5850e3fd946dd353.jsonl.b.pool.opentimestamps.org.ots
+28a961bf32e0d57fd9fa728a4d4be243691584111132b777ffc2e973475ab848  plans/held-back/record-chain/chain-head-5850e3fd946dd353/CHAIN_5850e3fd946dd353.jsonl.bob.btc.calendar.opentimestamps.org.ots
+68f7476c52fa328fd80526b642fd493f6c6a5ddf51c9b43eee15c287e3a2a8de  plans/held-back/record-chain/chain-head-5850e3fd946dd353/CHAIN_5850e3fd946dd353.jsonl.digicert.tsr
+b91eafa87b64b601f975e8575b588e6ae31531d84af363a223a39976663ecb27  plans/held-back/record-chain/chain-head-5850e3fd946dd353/CHAIN_5850e3fd946dd353.jsonl.tsq
 27bcbc665a66614f879409502fa7f7f73e427e293476292c754db361e2d53ff5  plans/held-back/record-chain/chain-head-5d692a2d31d53051/CHAIN_5d692a2d31d53051.jsonl.a.pool.opentimestamps.org.ots
 acc31a15412f405697366c9c3f3ed43243987e5e277e8a7a316d77dc26af8943  plans/held-back/record-chain/chain-head-5d692a2d31d53051/CHAIN_5d692a2d31d53051.jsonl.alice.btc.calendar.opentimestamps.org.ots
 bd7a4efe454368877c6117b9404b64f312d072e61f9932a1da897a3b46e1e8f1  plans/held-back/record-chain/chain-head-5d692a2d31d53051/CHAIN_5d692a2d31d53051.jsonl.b.pool.opentimestamps.org.ots
